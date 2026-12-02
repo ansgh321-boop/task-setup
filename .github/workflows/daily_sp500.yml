@@ -3,7 +3,7 @@ name: Daily S&P 500 Disparity Tracker
 on:
   schedule:
     # 매주 월~금 UTC 21:30 (한국시간 화~토 오전 6:30)
-    - cron: "30 21 * * 1-5"
+    - cron: "5 21 * * 1-5"
   workflow_dispatch:
 
 permissions:
