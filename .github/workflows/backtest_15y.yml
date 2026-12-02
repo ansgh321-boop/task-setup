@@ -1,0 +1,47 @@
+name: S&P 500 15-Year Backtest
+
+on:
+  workflow_dispatch: # 원할 때 버튼으로 수동 실행
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run 15-year backtest
+        run: python backtest_15y.py
+
+      - name: Commit and push results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "Add S&P 500 15-year backtest results"
+          git push
+
+      - name: Send backtest results via Gmail
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.GMAIL_USER }}
+          password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          subject: "[S&P 500 15년 백테스트] 승률 TOP 3 리포트"
+          to: ${{ secrets.GMAIL_USER }}
+          from: "S&P500 Backtest <${{ secrets.GMAIL_USER }}>"
+          body: file://data/backtest_15y_summary.txt
+          attachments: data/backtest_15y_results.csv
