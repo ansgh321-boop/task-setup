@@ -1,27 +1,30 @@
-=== S&P 500 개선 조건 15년 백테스트 결과 ===
-조건: 종가 손절 + 장중 -5% 비상 손절 / 이격도 85·90 이하 3일 / 50일선 상승 추세
+=== S&P 500 분할매수(50/50) 15년 백테스트 결과 ===
+조건: 50일선 제외 / 이격도 85·90 이하 3일 / 1차 50% → -10% 2차 50% → 2차 대비 -5% 손절
 
-[S&P 500 전체 통합 성적]
-- 총 매매 횟수: 183회 (승: 53회)
-- 전체 승률: 29.0%
-- 1회 평균 수익률: -0.59%
-- 전체 손익비(PF): 0.82
+[S&P 500 전체 통합 성적 (총 시드머니 기준)]
+- 총 매매 횟수: 2357회 (승: 1525회)
+  · 1차 매수 후 바로 20일선 익절: 1414회
+  · 2차 물타기 후 20일선 익절: 247회
+  · 2차 매수가 대비 -5% 손절: 654회
+- 전체 승률: 64.7%
+- 1회 평균 수익률: 0.74%
+- 전체 손익비(PF): 1.24
 
-[승률 TOP 3 기업 (최소 3회 이상 매매)]
-Ticker             Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-   FCX Freeport-McMoRan   Materials       3     3        100.0           7.07          99.00
-  STLD   Steel Dynamics   Materials       3     3        100.0           5.18          99.00
-  ILMN   Illumina, Inc. Health Care       3     2         66.7           4.44           7.49
+[승률 TOP 3 기업 (최소 10회 이상 매매)]
+Ticker       Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
+  UBER       Uber Industrials      10     9         90.0           3.21           3.79
+  MRNA    Moderna Health Care      20    17         85.0           2.54           2.48
+   NRG NRG Energy   Utilities      12    10         83.3           3.93           5.35
 
-[참고: 상위 10개 기업 (최소 3회 이상 매매)]
-Ticker                           Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-   FCX               Freeport-McMoRan   Materials       3     3        100.0           7.07          99.00
-  STLD                 Steel Dynamics   Materials       3     3        100.0           5.18          99.00
-  ILMN                 Illumina, Inc. Health Care       3     2         66.7           4.44           7.49
-   TPL Texas Pacific Land Corporation      Energy       5     3         60.0           1.21           1.61
-  MRNA                        Moderna Health Care       8     4         50.0           3.18           2.91
-  UBER                           Uber Industrials       4     2         50.0           3.09           2.18
-   VRT                         Vertiv Industrials       3     1         33.3           2.94           1.88
-   LUV             Southwest Airlines Industrials       3     1         33.3           0.53           1.31
-   MPC             Marathon Petroleum      Energy       3     1         33.3          -0.77           0.74
-  COIN                       Coinbase  Financials      10     3         30.0          -0.06           0.98
+[참고: 상위 10개 기업 (최소 10회 이상 매매)]
+Ticker                         Name                 Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
+  UBER                         Uber            Industrials      10     9         90.0           3.21           3.79
+  MRNA                      Moderna            Health Care      20    17         85.0           2.54           2.48
+   NRG                   NRG Energy              Utilities      12    10         83.3           3.93           5.35
+   VRT                       Vertiv            Industrials      11     9         81.8           4.03           3.27
+   PSX                  Phillips 66                 Energy      11     9         81.8           0.55           1.25
+  FANG           Diamondback Energy                 Energy      16    13         81.2           1.79           1.88
+  TSLA                  Tesla, Inc. Consumer Discretionary      10     8         80.0           3.65           2.87
+    EL Estée Lauder Companies (The)       Consumer Staples      10     8         80.0           2.28           2.17
+   NEM                      Newmont              Materials      10     8         80.0           0.92           1.74
+  ILMN               Illumina, Inc.            Health Care      19    15         78.9           1.15           1.69
