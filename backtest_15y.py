@@ -18,10 +18,11 @@ ADD_BUY_2ND_DROP = 0.05    # 1차 매수가 대비 -5%
 ADD_BUY_3RD_DROP = 0.10    # 1차 매수가 대비 -10%
 MAX_SEED_LOSS_PCT = 0.10   # 총 시드머니 기준 -10% 도달 시 전량 손절
 MIN_PROFIT_MARGIN = 0.02   # 20일선 익절 시 최소 +2.0% 수익 확보
+TOP_N = 500                # 상위 1~500위까지만 분석
 
 
-def get_small_mid_cap_info() -> pd.DataFrame:
-    """위키피디아에서 S&P 400(중형주) + S&P 600(소형주) 1,000개 중소형주와 섹터 정보를 가져옵니다."""
+def get_top500_small_mid_cap() -> pd.DataFrame:
+    """위키피디아에서 S&P 400(중형주) + S&P 600(소형주) 순서대로 상위 1~500위 기업을 가져옵니다."""
     headers = {"User-Agent": "Mozilla/5.0"}
     urls = [
         "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies",
@@ -33,7 +34,6 @@ def get_small_mid_cap_info() -> pd.DataFrame:
         resp.raise_for_status()
         tables = pd.read_html(StringIO(resp.text))
         for tbl in tables:
-            cols = [str(c) for c in tbl.columns]
             sym_col = next((c for c in tbl.columns if "Symbol" in str(c) or "Ticker" in str(c)), None)
             sec_col = next((c for c in tbl.columns if "Security" in str(c) or "Company" in str(c)), None)
             gics_col = next((c for c in tbl.columns if "GICS Sector" in str(c) or "Sector" in str(c)), None)
@@ -46,8 +46,13 @@ def get_small_mid_cap_info() -> pd.DataFrame:
                 frames.append(sub)
                 break
 
-    df = pd.concat(frames, ignore_index=True).drop_duplicates(subset=["Ticker"]).reset_index(drop=True)
-    print(f"중소형주(S&P 400 + S&P 600) 총 {len(df)}개 종목 로드 완료")
+    df = (
+        pd.concat(frames, ignore_index=True)
+        .drop_duplicates(subset=["Ticker"])
+        .head(TOP_N)
+        .reset_index(drop=True)
+    )
+    print(f"중소형주 상위 1~{len(df)}위 종목 로드 완료")
     return df
 
 
@@ -215,20 +220,20 @@ def format_summary_block(trade_list: list[tuple[float, str]]) -> str:
 
 def main():
     os.makedirs("data", exist_ok=True)
-    sm_df = get_small_mid_cap_info()
+    sm_df = get_top500_small_mid_cap()
     tickers = sm_df["Ticker"].tolist()
     sector_map = dict(zip(sm_df["Ticker"], sm_df["Sector"]))
     name_map = dict(zip(sm_df["Ticker"], sm_df["Name"]))
 
-    print(f"미국 중소형주 {len(tickers)}개 종목 (이격도 80/85 vs 85/90 비교) 15년 백테스트 시작...")
-    results_80_85 = []
-    trades_80_85: list[tuple[float, str]] = []
+    print(f"미국 중소형주 상위 1~{len(tickers)}위 (85/90 vs 80/85 비교) 15년 백테스트 시작...")
+    results_85_90 = []
     trades_85_90: list[tuple[float, str]] = []
+    trades_80_85: list[tuple[float, str]] = []
 
     chunk_size = 100
     for start in range(0, len(tickers), chunk_size):
         chunk = tickers[start : start + chunk_size]
-        print(f"데이터 다운로드 중: {start + 1} ~ {min(start + chunk_size, len(tickers))}번 종목")
+        print(f"데이터 다운로드 중: {start + 1} ~ {min(start + chunk_size, len(tickers))}위")
         try:
             data = yf.download(
                 chunk,
@@ -265,32 +270,32 @@ def main():
             sector = str(sector_map.get(ticker, ""))
             is_high_vol = sector in HIGH_VOL_SECTORS
 
-            # 1) 낮춘 기준 (고변동성 80 / 일반 85)
-            th_low = 80.0 if is_high_vol else 85.0
-            stats_low, tr_low = run_backtest_single(t_df, th_low)
-            if stats_low:
-                trades_80_85.extend(tr_low)
-                results_80_85.append({
+            # 1) 기본 기준 (고변동성 85 / 일반 90)
+            th_base = 85.0 if is_high_vol else 90.0
+            stats_base, tr_base = run_backtest_single(t_df, th_base)
+            if stats_base:
+                trades_85_90.extend(tr_base)
+                results_85_90.append({
                     "Ticker": ticker,
                     "Name": name_map.get(ticker, ""),
                     "Sector": sector,
-                    **stats_low,
+                    **stats_base,
                 })
 
-            # 2) 비교용 기존 대형주 기준 (고변동성 85 / 일반 90)
-            th_base = 85.0 if is_high_vol else 90.0
-            _, tr_base = run_backtest_single(t_df, th_base)
-            if tr_base:
-                trades_85_90.extend(tr_base)
+            # 2) 하향 기준 (고변동성 80 / 일반 85)
+            th_low = 80.0 if is_high_vol else 85.0
+            _, tr_low = run_backtest_single(t_df, th_low)
+            if tr_low:
+                trades_80_85.extend(tr_low)
 
-    res_df = pd.DataFrame(results_80_85)
+    res_df = pd.DataFrame(results_85_90)
 
-    if res_df.empty or not trades_80_85:
+    if res_df.empty or not trades_85_90:
         pd.DataFrame(
             columns=["Ticker", "Name", "Sector", "Trades", "Wins", "Win_Rate(%)", "Avg_Return(%)", "Profit_Factor"]
         ).to_csv("data/backtest_15y_results.csv", index=False, encoding="utf-8-sig")
         with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f:
-            f.write("중소형주 백테스트 조건을 충족한 거래 기록이 없습니다.\n")
+            f.write("중소형주 상위 1~500위 백테스트 조건을 충족한 거래 기록이 없습니다.\n")
         return
 
     filtered = res_df[res_df["Trades"] >= 10].copy()
@@ -298,9 +303,6 @@ def main():
     if len(filtered) < 10:
         filtered = res_df[res_df["Trades"] >= 5].copy()
         min_trades_label = 5
-    if filtered.empty:
-        filtered = res_df.copy()
-        min_trades_label = 1
 
     filtered = filtered.sort_values(
         by=["Profit_Factor", "Avg_Return(%)", "Win_Rate(%)"],
@@ -310,17 +312,17 @@ def main():
     filtered.to_csv("data/backtest_15y_results.csv", index=False, encoding="utf-8-sig")
 
     summary_lines = [
-        f"=== 미국 중소형주 ({len(tickers)}종목) 이격도 80/85 하향 15년 백테스트 결과 ===",
-        "대상: S&P MidCap 400 + S&P SmallCap 600 (러셀 2000 대응 1,000개 중소형주)",
+        f"=== 미국 중소형주 상위 1~{len(tickers)}위 15년 백테스트 결과 ===",
+        "대상: S&P MidCap 400 (400개) + S&P SmallCap 600 상위 100개 = 상위 500종목",
         "조건: 비중 50:25:25 / 20일선(+2%↑) 절반익절 + 5일선 홀딩 / 총 시드 -10% 손절",
         "",
-        "[1. 낮춘 기준 (고변동성 80 / 일반 85 이하 3일)]",
-        format_summary_block(trades_80_85),
-        "",
-        "[2. 비교용: 기존 대형주 기준 (고변동성 85 / 일반 90 이하 3일)]",
+        "[1. 이격도 85/90 기준 (고변동성 85 / 일반 90 이하 3일)]",
         format_summary_block(trades_85_90),
         "",
-        f"[3. 중소형주 (이격도 80/85) 손익비·수익률 TOP 10 기업 (최소 {min_trades_label}회 이상)]",
+        "[2. 이격도 80/85 기준 (고변동성 80 / 일반 85 이하 3일)]",
+        format_summary_block(trades_80_85),
+        "",
+        f"[3. 중소형주 상위 1~500위 (85/90) 손익비·수익률 TOP 10 기업 (최소 {min_trades_label}회 이상)]",
         filtered.head(10).to_string(index=False),
     ]
     summary_text = "\n".join(summary_lines)
