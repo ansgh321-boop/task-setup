@@ -1,30 +1,32 @@
-=== S&P 500 분할매수(50/50) 15년 백테스트 결과 ===
-조건: 50일선 제외 / 이격도 85·90 이하 3일 / 1차 50% → -10% 2차 50% → 2차 대비 -5% 손절
+=== S&P 500 3분할(총 시드 -10% 손절) 15년 백테스트 결과 ===
+조건: 50일선 제외 / 이격도 85·90 이하 3일 / 1차(1/3) → -5% 2차(1/3) → -10% 3차(1/3) → 총 시드 -10% 손절
 
 [S&P 500 전체 통합 성적 (총 시드머니 기준)]
-- 총 매매 횟수: 2357회 (승: 1525회)
-  · 1차 매수 후 바로 20일선 익절: 1414회
-  · 2차 물타기 후 20일선 익절: 247회
-  · 2차 매수가 대비 -5% 손절: 654회
-- 전체 승률: 64.7%
-- 1회 평균 수익률: 0.74%
-- 전체 손익비(PF): 1.24
+- 총 매매 횟수: 2347회 (승: 1612회)
+  · 1차 매수 후 20일선 익절: 938회
+  · 2차 매수(-5%) 후 20일선 익절: 414회
+  · 3차 매수(-10%) 후 20일선 익절: 260회
+  · 20일선 도달했으나 평단 아래 청산: 93회
+  · 총 시드 -10% 최종 손절: 642회
+- 전체 승률: 68.7%
+- 1회 평균 수익률: 0.76%
+- 전체 손익비(PF): 1.26
 
 [승률 TOP 3 기업 (최소 10회 이상 매매)]
-Ticker       Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-  UBER       Uber Industrials      10     9         90.0           3.21           3.79
-  MRNA    Moderna Health Care      20    17         85.0           2.54           2.48
-   NRG NRG Energy   Utilities      12    10         83.3           3.93           5.35
+Ticker           Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
+   NRG     NRG Energy   Utilities      12    11         91.7           3.51           5.21
+  UBER           Uber Industrials      10     9         90.0           2.65           3.65
+  ILMN Illumina, Inc. Health Care      19    17         89.5           1.88           2.77
 
 [참고: 상위 10개 기업 (최소 10회 이상 매매)]
-Ticker                         Name                 Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-  UBER                         Uber            Industrials      10     9         90.0           3.21           3.79
-  MRNA                      Moderna            Health Care      20    17         85.0           2.54           2.48
-   NRG                   NRG Energy              Utilities      12    10         83.3           3.93           5.35
-   VRT                       Vertiv            Industrials      11     9         81.8           4.03           3.27
-   PSX                  Phillips 66                 Energy      11     9         81.8           0.55           1.25
-  FANG           Diamondback Energy                 Energy      16    13         81.2           1.79           1.88
-  TSLA                  Tesla, Inc. Consumer Discretionary      10     8         80.0           3.65           2.87
-    EL Estée Lauder Companies (The)       Consumer Staples      10     8         80.0           2.28           2.17
-   NEM                      Newmont              Materials      10     8         80.0           0.92           1.74
-  ILMN               Illumina, Inc.            Health Care      19    15         78.9           1.15           1.69
+Ticker               Name                 Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
+   NRG         NRG Energy              Utilities      12    11         91.7           3.51           5.21
+  UBER               Uber            Industrials      10     9         90.0           2.65           3.65
+  ILMN     Illumina, Inc.            Health Care      19    17         89.5           1.88           2.77
+  MRNA            Moderna            Health Care      20    17         85.0           2.93           2.68
+   VRT             Vertiv            Industrials      11     9         81.8           3.65           3.01
+  INCY             Incyte            Health Care      11     9         81.8           1.38           2.34
+   PSX        Phillips 66                 Energy      11     9         81.8           1.15           1.63
+  STLD     Steel Dynamics              Materials      11     9         81.8           0.54           1.30
+  TSLA        Tesla, Inc. Consumer Discretionary      10     8         80.0           3.25           2.63
+  FANG Diamondback Energy                 Energy      15    12         80.0           1.94           1.97
