@@ -4,14 +4,12 @@ import requests
 import pandas as pd
 import yfinance as yf
 
-# 러셀 2000 고변동성 섹터 분류
+# 중소형주 고변동성 섹터 분류
 HIGH_VOL_SECTORS = {
     "Information Technology",
     "Communication Services",
     "Consumer Discretionary",
-    "Technology",
     "Health Care",
-    "Biotechnology",
 }
 
 # 비대칭 3분할 비중 및 익절·손절 규칙 (S&P 500 확정본 동일)
@@ -20,85 +18,37 @@ ADD_BUY_2ND_DROP = 0.05    # 1차 매수가 대비 -5%
 ADD_BUY_3RD_DROP = 0.10    # 1차 매수가 대비 -10%
 MAX_SEED_LOSS_PCT = 0.10   # 총 시드머니 기준 -10% 도달 시 전량 손절
 MIN_PROFIT_MARGIN = 0.02   # 20일선 익절 시 최소 +2.0% 수익 확보
-MAX_TEST_STOCKS = 800      # 실행 시간 안정을 위한 유동성 상위 800개 종목 제한
 
 
-def get_russell2000_info() -> pd.DataFrame:
-    """러셀 2000 구성종목 리스트를 다중 소스(GitHub/iShares/SEC)로 안전하게 수집합니다."""
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        "Accept": "text/csv,text/plain,*/*",
-    }
-
-    # 1순위: 공개된 러셀 2000 / 중소형주 구성종목 CSV (차단 없음)
-    candidate_urls = [
-        "https://raw.githubusercontent.com/ikostanov/Russell2000/master/russell_2000.csv",
-        "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+def get_small_mid_cap_info() -> pd.DataFrame:
+    """위키피디아에서 S&P 400(중형주) + S&P 600(소형주) 1,000개 중소형주와 섹터 정보를 가져옵니다."""
+    headers = {"User-Agent": "Mozilla/5.0"}
+    urls = [
+        "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies",
+        "https://en.wikipedia.org/wiki/List_of_S%26P_600_companies",
     ]
-    try:
-        resp = requests.get(candidate_urls[0], headers=headers, timeout=15)
-        if resp.status_code == 200 and len(resp.text) > 1000:
-            df = pd.read_csv(StringIO(resp.text))
-            ticker_col = next((c for c in df.columns if "symbol" in c.lower() or "ticker" in c.lower()), df.columns[0])
-            name_col = next((c for c in df.columns if "name" in c.lower() or "company" in c.lower()), ticker_col)
-            sec_col = next((c for c in df.columns if "sector" in c.lower()), None)
+    frames = []
+    for url in urls:
+        resp = requests.get(url, headers=headers, timeout=15)
+        resp.raise_for_status()
+        tables = pd.read_html(StringIO(resp.text))
+        for tbl in tables:
+            cols = [str(c) for c in tbl.columns]
+            sym_col = next((c for c in tbl.columns if "Symbol" in str(c) or "Ticker" in str(c)), None)
+            sec_col = next((c for c in tbl.columns if "Security" in str(c) or "Company" in str(c)), None)
+            gics_col = next((c for c in tbl.columns if "GICS Sector" in str(c) or "Sector" in str(c)), None)
+            if sym_col and sec_col and gics_col and len(tbl) >= 300:
+                sub = pd.DataFrame({
+                    "Ticker": tbl[sym_col].astype(str).str.strip().str.replace(".", "-", regex=False),
+                    "Name": tbl[sec_col].astype(str).str.strip(),
+                    "Sector": tbl[gics_col].astype(str).str.strip(),
+                })
+                frames.append(sub)
+                break
 
-            out = pd.DataFrame()
-            out["Ticker"] = df[ticker_col].astype(str).str.strip().str.replace(".", "-", regex=False)
-            out["Name"] = df[name_col].astype(str).str.strip()
-            out["Sector"] = df[sec_col].astype(str).str.strip() if sec_col else "Unknown"
-            out = out[out["Ticker"].str.match(r"^[A-Z]{1,5}(-[A-Z])?$")].drop_duplicates("Ticker")
-            if len(out) >= 500:
-                print(f"GitHub 데이터셋에서 러셀 2000 {len(out)}개 종목 로드 완료")
-                return out.head(MAX_TEST_STOCKS).reset_index(drop=True)
-    except Exception as e:
-        print(f"1순위 소스 건너뜀: {e}")
-
-    # 2순위: iShares Russell 2000 ETF(IWM) 공식 CSV
-    try:
-        iwm_url = (
-            "https://www.ishares.com/us/products/239710/ishares-russell-2000-etf/"
-            "1467271812596.ajax?fileType=csv&fileName=IWM_holdings&dataType=fund"
-        )
-        resp = requests.get(iwm_url, headers=headers, timeout=20)
-        if resp.status_code == 200:
-            lines = resp.text.splitlines()
-            header_idx = next((i for i, line in enumerate(lines) if "Ticker" in line and "Name" in line), None)
-            if header_idx is not None:
-                df = pd.read_csv(StringIO("\n".join(lines[header_idx:])))
-                if "Asset Class" in df.columns:
-                    df = df[df["Asset Class"] == "Equity"].copy()
-                df["Ticker"] = df["Ticker"].astype(str).str.strip().str.replace(".", "-", regex=False)
-                df = df[df["Ticker"].str.match(r"^[A-Z]{1,5}(-[A-Z])?$")].drop_duplicates("Ticker")
-                if "Sector" not in df.columns:
-                    df["Sector"] = "Unknown"
-                if len(df) >= 500:
-                    print(f"iShares IWM에서 러셀 2000 {len(df)}개 종목 로드 완료")
-                    return df[["Ticker", "Name", "Sector"]].head(MAX_TEST_STOCKS).reset_index(drop=True)
-    except Exception as e:
-        print(f"2순위 소스 건너뜀: {e}")
-
-    # 3순위 비상 폴백: NASDAQ Trader 전체 상장 종목 중 S&P 500 대형주 제외한 중소형주 800개 추출
-    print("3순위 비상 폴백(NASDAQ 상장 중소형주 풀)으로 전환합니다...")
-    sp_resp = requests.get(
-        "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", headers=headers, timeout=15
-    )
-    sp_df = pd.read_html(StringIO(sp_resp.text))[0]
-    sp500_set = set(sp_df["Symbol"].str.replace(".", "-", regex=False))
-
-    nasdaq_resp = requests.get("https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqtraded.txt", timeout=15)
-    nd_df = pd.read_csv(StringIO(nasdaq_resp.text), sep="|")
-    nd_df = nd_df[(nd_df["Test Issue"] == "N") & (nd_df["ETF"] == "N")].copy()
-    nd_df["Ticker"] = nd_df["Symbol"].astype(str).str.strip().str.replace(".", "-", regex=False)
-    nd_df = nd_df[nd_df["Ticker"].str.match(r"^[A-Z]{1,4}$")]
-    nd_df = nd_df[~nd_df["Ticker"].isin(sp500_set)].drop_duplicates("Ticker")
-
-    out = pd.DataFrame({
-        "Ticker": nd_df["Ticker"].head(MAX_TEST_STOCKS),
-        "Name": nd_df["Security Name"].head(MAX_TEST_STOCKS),
-        "Sector": "Unknown",
-    }).reset_index(drop=True)
-    return out
+    df = pd.concat(frames, ignore_index=True).drop_duplicates(subset=["Ticker"]).reset_index(drop=True)
+    print(f"중소형주(S&P 400 + S&P 600) 총 {len(df)}개 종목 로드 완료")
+    return df
 
 
 def run_backtest_single(
@@ -265,12 +215,12 @@ def format_summary_block(trade_list: list[tuple[float, str]]) -> str:
 
 def main():
     os.makedirs("data", exist_ok=True)
-    r2k_df = get_russell2000_info()
-    tickers = r2k_df["Ticker"].tolist()
-    sector_map = dict(zip(r2k_df["Ticker"], r2k_df["Sector"]))
-    name_map = dict(zip(r2k_df["Ticker"], r2k_df["Name"]))
+    sm_df = get_small_mid_cap_info()
+    tickers = sm_df["Ticker"].tolist()
+    sector_map = dict(zip(sm_df["Ticker"], sm_df["Sector"]))
+    name_map = dict(zip(sm_df["Ticker"], sm_df["Name"]))
 
-    print(f"러셀 2000 {len(tickers)}개 종목 (이격도 80/85 vs 85/90 비교) 15년 백테스트 시작...")
+    print(f"미국 중소형주 {len(tickers)}개 종목 (이격도 80/85 vs 85/90 비교) 15년 백테스트 시작...")
     results_80_85 = []
     trades_80_85: list[tuple[float, str]] = []
     trades_85_90: list[tuple[float, str]] = []
@@ -327,7 +277,7 @@ def main():
                     **stats_low,
                 })
 
-            # 2) 비교용 기존 S&P 500 기준 (고변동성 85 / 일반 90)
+            # 2) 비교용 기존 대형주 기준 (고변동성 85 / 일반 90)
             th_base = 85.0 if is_high_vol else 90.0
             _, tr_base = run_backtest_single(t_df, th_base)
             if tr_base:
@@ -336,7 +286,50 @@ def main():
     res_df = pd.DataFrame(results_80_85)
 
     if res_df.empty or not trades_80_85:
-        pd.DataFrame(columns=["Ticker", "Name", "Sector", "Trades", "Wins", "Win_Rate(%)", "Avg_Return(%)", "Profit_Factor"]).to_csv(
-            "data/backtest_15y_results.csv", index=False, encoding="utf-8-sig"
-        )
-        with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f
+        pd.DataFrame(
+            columns=["Ticker", "Name", "Sector", "Trades", "Wins", "Win_Rate(%)", "Avg_Return(%)", "Profit_Factor"]
+        ).to_csv("data/backtest_15y_results.csv", index=False, encoding="utf-8-sig")
+        with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f:
+            f.write("중소형주 백테스트 조건을 충족한 거래 기록이 없습니다.\n")
+        return
+
+    filtered = res_df[res_df["Trades"] >= 10].copy()
+    min_trades_label = 10
+    if len(filtered) < 10:
+        filtered = res_df[res_df["Trades"] >= 5].copy()
+        min_trades_label = 5
+    if filtered.empty:
+        filtered = res_df.copy()
+        min_trades_label = 1
+
+    filtered = filtered.sort_values(
+        by=["Profit_Factor", "Avg_Return(%)", "Win_Rate(%)"],
+        ascending=[False, False, False],
+    ).reset_index(drop=True)
+
+    filtered.to_csv("data/backtest_15y_results.csv", index=False, encoding="utf-8-sig")
+
+    summary_lines = [
+        f"=== 미국 중소형주 ({len(tickers)}종목) 이격도 80/85 하향 15년 백테스트 결과 ===",
+        "대상: S&P MidCap 400 + S&P SmallCap 600 (러셀 2000 대응 1,000개 중소형주)",
+        "조건: 비중 50:25:25 / 20일선(+2%↑) 절반익절 + 5일선 홀딩 / 총 시드 -10% 손절",
+        "",
+        "[1. 낮춘 기준 (고변동성 80 / 일반 85 이하 3일)]",
+        format_summary_block(trades_80_85),
+        "",
+        "[2. 비교용: 기존 대형주 기준 (고변동성 85 / 일반 90 이하 3일)]",
+        format_summary_block(trades_85_90),
+        "",
+        f"[3. 중소형주 (이격도 80/85) 손익비·수익률 TOP 10 기업 (최소 {min_trades_label}회 이상)]",
+        filtered.head(10).to_string(index=False),
+    ]
+    summary_text = "\n".join(summary_lines)
+
+    with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f:
+        f.write(summary_text)
+
+    print(summary_text)
+
+
+if __name__ == "__main__":
+    main()
