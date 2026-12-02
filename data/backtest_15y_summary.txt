@@ -1,20 +1,27 @@
-=== S&P 500 전체 15년 백테스트 결과 (최소 10회 이상 매매 기준) ===
+=== S&P 500 개선 조건 15년 백테스트 결과 ===
+조건: 종가 손절 + 장중 -5% 비상 손절 / 이격도 85·90 이하 3일 / 50일선 상승 추세
 
-[승률 TOP 3 기업]
-Ticker                            Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-   PGR         Progressive Corporation  Financials      11     7         63.6           2.56           5.47
-   HWM                Howmet Aerospace Industrials      26    16         61.5           2.57           2.13
-   FRT Federal Realty Investment Trust Real Estate      20    12         60.0           1.16           2.00
+[S&P 500 전체 통합 성적]
+- 총 매매 횟수: 183회 (승: 53회)
+- 전체 승률: 29.0%
+- 1회 평균 수익률: -0.59%
+- 전체 손익비(PF): 0.82
 
-[참고: 상위 10개 기업]
-Ticker                            Name                 Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-   PGR         Progressive Corporation             Financials      11     7         63.6           2.56           5.47
-   HWM                Howmet Aerospace            Industrials      26    16         61.5           2.57           2.13
-   FRT Federal Realty Investment Trust            Real Estate      20    12         60.0           1.16           2.00
-   STE                          Steris            Health Care      19    11         57.9           2.24           4.83
-   CNP              CenterPoint Energy              Utilities      14     8         57.1           4.08           5.76
-    GD                General Dynamics            Industrials      14     8         57.1           2.26           2.61
-   UNH              UnitedHealth Group            Health Care      24    13         54.2           2.09           3.66
-  ULTA                     Ulta Beauty Consumer Discretionary      16     8         50.0           3.12           5.20
-   CHD                 Church & Dwight       Consumer Staples      14     7         50.0           1.55           3.64
-   KMB                  Kimberly-Clark       Consumer Staples      14     7         50.0           1.22           2.78
+[승률 TOP 3 기업 (최소 3회 이상 매매)]
+Ticker             Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
+   FCX Freeport-McMoRan   Materials       3     3        100.0           7.07          99.00
+  STLD   Steel Dynamics   Materials       3     3        100.0           5.18          99.00
+  ILMN   Illumina, Inc. Health Care       3     2         66.7           4.44           7.49
+
+[참고: 상위 10개 기업 (최소 3회 이상 매매)]
+Ticker                           Name      Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
+   FCX               Freeport-McMoRan   Materials       3     3        100.0           7.07          99.00
+  STLD                 Steel Dynamics   Materials       3     3        100.0           5.18          99.00
+  ILMN                 Illumina, Inc. Health Care       3     2         66.7           4.44           7.49
+   TPL Texas Pacific Land Corporation      Energy       5     3         60.0           1.21           1.61
+  MRNA                        Moderna Health Care       8     4         50.0           3.18           2.91
+  UBER                           Uber Industrials       4     2         50.0           3.09           2.18
+   VRT                         Vertiv Industrials       3     1         33.3           2.94           1.88
+   LUV             Southwest Airlines Industrials       3     1         33.3           0.53           1.31
+   MPC             Marathon Petroleum      Energy       3     1         33.3          -0.77           0.74
+  COIN                       Coinbase  Financials      10     3         30.0          -0.06           0.98
