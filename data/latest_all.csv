@@ -1,4 +1,5 @@
 ﻿Date,Ticker,Name,Sector,Status,Close,Low(손절참고),MA20(매도목표),MA50,Change(%),Disp20,Disp20_Threshold,Oversold_3D,MACD_Hist,MACD_Shrinking,Candle_OK
+2026-12-01,SNDK,Sandisk,Information Technology,관심 (3일 과매도 + MACD 축소),94.39,94.16,126.56,170.69,-2.71,74.59,90.0,True,-0.9045,True,False
 2026-12-01,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,관심 (3일 과매도 + MACD 축소),199.72,199.47,238.87,241.17,-3.37,83.61,90.0,True,-5.2169,True,False
 2026-12-01,INTU,Intuit,Information Technology,매수 후보 (전 조건 충족),273.72,266.26,315.19,311.29,1.18,86.84,90.0,True,-6.5651,True,True
 2026-12-01,COIN,Coinbase,Financials,관찰 (3일 과매도 유지),109.59,109.29,121.15,154.55,5.47,90.46,95.0,True,0.4067,False,False
@@ -7,7 +8,6 @@
 2026-12-01,EBAY,eBay Inc.,Consumer Discretionary,,109.0,106.61,118.49,115.96,-0.36,91.99,90.0,False,-1.4988,False,True
 2026-12-01,VEEV,Veeva Systems,Health Care,매수 후보 (전 조건 충족),265.71,262.87,287.94,293.5,0.32,92.28,95.0,True,-2.9725,True,True
 2026-12-01,DVA,DaVita,Health Care,관심 (3일 과매도 + MACD 축소),160.32,159.93,173.06,178.05,-3.02,92.64,95.0,True,-0.8501,True,False
-2026-12-01,SNDK,Sandisk,Information Technology,,93.87,85.26,101.19,153.91,4.5,92.77,90.0,False,1.8449,False,True
 2026-12-01,WST,West Pharmaceutical Services,Health Care,매수 후보 (전 조건 충족),369.7,362.07,398.18,388.26,-0.29,92.85,95.0,True,-5.7928,True,True
 2026-12-01,MDT,Medtronic,Health Care,관찰 (3일 과매도 유지),93.11,92.82,100.15,94.98,-1.72,92.97,95.0,True,-1.2838,False,False
 2026-12-01,MSFT,Microsoft,Information Technology,,475.46,471.96,511.35,517.95,-2.41,92.98,90.0,False,-3.7235,False,False

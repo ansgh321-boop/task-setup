@@ -1,4 +1,5 @@
 ﻿Date,Ticker,Name,Sector,Status,Close,Low(손절참고),MA20(매도목표),MA50,Change(%),Disp20,Disp20_Threshold,Oversold_3D,MACD_Hist,MACD_Shrinking,Candle_OK
+2026-12-01,SNDK,Sandisk,Information Technology,관심 (3일 과매도 + MACD 축소),94.39,94.16,126.56,170.69,-2.71,74.59,90.0,True,-0.9045,True,False
 2026-12-01,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,관심 (3일 과매도 + MACD 축소),199.72,199.47,238.87,241.17,-3.37,83.61,90.0,True,-5.2169,True,False
 2026-12-01,INTU,Intuit,Information Technology,매수 후보 (전 조건 충족),273.72,266.26,315.19,311.29,1.18,86.84,90.0,True,-6.5651,True,True
 2026-12-01,COIN,Coinbase,Financials,관찰 (3일 과매도 유지),109.59,109.29,121.15,154.55,5.47,90.46,95.0,True,0.4067,False,False
