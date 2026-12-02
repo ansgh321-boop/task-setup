@@ -1,59 +1,115 @@
 ﻿Ticker,Name,Sector,Trades,Wins,Win_Rate(%),Avg_Return(%),Profit_Factor
-RRC,Range Resources,Energy,11,11,100.0,6.46,99.0
-LEU,Centrus Energy Corp.,Energy,29,19,65.5,10.32,3.91
-OII,"Oceaneering International, Inc.",Energy,10,7,70.0,6.77,3.17
-AGNT,"eXp World Holdings, Inc.",Real Estate,14,11,78.6,3.55,2.65
-MTUS,Metallus Inc,Materials,11,7,63.6,5.94,2.63
-PI,"Impinj, Inc.",Information Technology,11,8,72.7,3.87,2.42
-NOG,"Northern Oil and Gas, Inc.",Energy,21,14,66.7,3.89,2.36
-TNDM,Tandem Diabetes Care,Health Care,13,9,69.2,4.04,2.31
-LQDA,Liquidia Corporation,Health Care,11,7,63.6,4.3,2.18
-AR,Antero Resources,Energy,13,8,61.5,3.98,2.04
-KTOS,Kratos Defense & Security Solutions,Industrials,12,9,75.0,1.67,1.96
-MTDR,Matador Resources,Energy,11,7,63.6,3.65,1.9
-PTCT,"PTC Therapeutics, Inc.",Health Care,10,4,40.0,4.32,1.85
-UNFI,United Natural Foods Inc,Consumer Staples,12,9,75.0,1.96,1.78
-GSHD,"Goosehead Insurance, Inc.",Financials,12,8,66.7,1.73,1.52
-DAVE,"Dave, Inc.",Financials,15,7,46.7,2.64,1.49
-SRPT,Sarepta Therapeutics,Health Care,12,8,66.7,1.49,1.45
-AA,Alcoa,Materials,14,9,64.3,1.54,1.43
-CRK,"Comstock Resources, Inc.",Energy,27,14,51.9,1.72,1.36
-HL,Hecla Mining,Materials,12,8,66.7,1.14,1.34
-SEDG,SolarEdge,Information Technology,10,6,60.0,1.38,1.27
-MUR,Murphy Oil,Energy,10,6,60.0,1.1,1.27
-LQDT,"Liquidity Services, Inc.",Industrials,10,8,80.0,0.46,1.27
-CDE,Coeur Mining,Materials,18,12,66.7,0.77,1.23
-GNW,"Genworth Financial, Inc.",Financials,11,6,54.5,0.95,1.21
-CLF,Cleveland-Cliffs,Materials,23,12,52.2,0.86,1.18
-CAR,Avis Budget Group,Industrials,19,12,63.2,0.59,1.14
-PTEN,"Patterson-UTI Energy, Inc.",Energy,11,7,63.6,0.47,1.13
-WRLD,World Acceptance Corporation,Financials,17,12,70.6,0.37,1.12
-CENX,Century Aluminum Company,Materials,22,13,59.1,0.08,1.02
-JBLU,JetBlue,Industrials,11,7,63.6,0.05,1.01
-CC,Chemours,Materials,15,9,60.0,0.04,1.01
-TGTX,"TG Therapeutics, Inc.",Health Care,16,8,50.0,-0.13,0.97
-RUN,Sunrun,Industrials,24,13,54.2,-0.36,0.92
-FRPT,Freshpet,Consumer Staples,12,6,50.0,-0.74,0.87
+ADMA,"ADMA Biologics, Inc.",Health Care,11,11,100.0,8.64,99.0
+RGLD,Royal Gold,Materials,11,10,90.9,3.57,4.93
+GME,GameStop,Consumer Discretionary,17,11,64.7,13.58,4.82
+CG,Carlyle Group (The),Financials,11,10,90.9,3.19,4.51
+THC,Tenet Health,Health Care,10,8,80.0,6.92,4.46
+ARLO,Arlo Technologies,Information Technology,10,7,70.0,5.56,3.31
+MP,MP Materials,Materials,22,18,81.8,3.99,3.2
+AESI,"Atlas Energy Solutions, Inc.",Energy,10,8,80.0,4.68,3.0
+CALX,Calix,Information Technology,13,11,84.6,2.35,2.53
+RRC,Range Resources,Energy,27,22,81.5,2.69,2.39
+JHX,James Hardie Industries,Materials,12,10,83.3,2.3,2.38
+CACC,Credit Acceptance,Financials,12,9,75.0,2.15,2.28
+CYTK,Cytokinetics,Health Care,14,11,78.6,2.63,2.23
+ATI,ATI Inc.,Industrials,22,18,81.8,2.22,2.22
+ASTH,"Astrana Health, Inc.",Health Care,22,17,77.3,3.67,2.2
+IESC,IES Holdings,Industrials,15,12,80.0,2.39,2.19
+CMC,Commercial Metals,Materials,13,11,84.6,1.82,2.18
+SMG,Scotts Miracle-Gro Company,Materials,12,10,83.3,1.89,2.13
+AVAV,AeroVironment,Industrials,25,21,84.0,1.7,2.07
+ACMR,"ACM Research, Inc.",Information Technology,13,9,69.2,3.28,2.03
+AROC,"Archrock, Inc.",Energy,18,14,77.8,2.13,1.96
+AR,Antero Resources,Energy,29,21,72.4,2.59,1.94
+AIR,AAR Corp.,Industrials,15,11,73.3,2.42,1.91
+WFRD,Weatherford International,Energy,12,10,83.3,1.52,1.91
+HIMS,Hims & Hers Health,Health Care,16,12,75.0,2.24,1.9
+FOUR,Shift4,Financials,12,9,75.0,2.0,1.8
+TEX,Terex,Industrials,21,17,81.0,1.46,1.77
+ASTE,"Astec Industries, Inc.",Industrials,13,11,84.6,1.18,1.77
+AX,"Axos Financial, Inc.",Financials,17,13,76.5,1.82,1.72
+CNX,CNX Resources,Energy,22,16,72.7,2.07,1.71
+SAIA,Saia,Industrials,13,10,76.9,1.64,1.71
+TREX,Trex,Industrials,13,11,84.6,1.42,1.7
+FTI,TechnipFMC,Energy,15,11,73.3,1.91,1.68
+APOG,"Apogee Enterprises, Inc.",Industrials,11,8,72.7,1.51,1.55
+CELH,Celsius Holdings,Consumer Staples,32,24,75.0,1.38,1.55
+HL,Hecla Mining,Materials,33,24,72.7,1.29,1.47
+BHF,Brighthouse Financial,Financials,12,7,58.3,1.89,1.45
+JEF,Jefferies,Financials,15,12,80.0,0.97,1.45
+CRS,Carpenter Technology,Industrials,18,14,77.8,1.11,1.44
+EXP,Eagle Materials,Materials,13,10,76.9,1.0,1.43
+KTOS,Kratos Defense & Security Solutions,Industrials,29,22,75.9,1.02,1.42
+PCTY,Paylocity,Industrials,13,10,76.9,0.94,1.41
+CAR,Avis Budget Group,Industrials,38,25,65.8,1.47,1.4
+ANDE,"The Andersons, Inc.",Consumer Staples,11,8,72.7,1.07,1.39
+MUR,Murphy Oil,Energy,22,15,68.2,1.17,1.37
+ANF,Abercrombie & Fitch,Consumer Discretionary,16,12,75.0,0.96,1.37
+HALO,Halozyme,Health Care,11,7,63.6,1.32,1.36
+ACHC,Acadia Healthcare,Health Care,10,5,50.0,1.57,1.3
+EEFT,Euronet Worldwide,Financials,11,8,72.7,0.77,1.28
+FLR,Fluor,Industrials,15,12,80.0,0.52,1.26
+DAR,Darling Ingredients,Consumer Staples,10,7,70.0,0.68,1.23
+MTDR,Matador Resources,Energy,29,18,62.1,0.85,1.21
+BCC,Boise Cascade,Industrials,13,9,69.2,0.56,1.18
+RH,RH,Consumer Discretionary,13,8,61.5,0.73,1.16
+CDE,Coeur Mining,Materials,46,31,67.4,0.39,1.12
+ALHC,"Alignment Healthcare, Inc.",Health Care,10,6,60.0,0.46,1.11
+TOST,"Toast, Inc.",Financials,11,7,63.6,0.41,1.11
+CLF,Cleveland-Cliffs,Materials,55,34,61.8,0.4,1.11
+ALLY,Ally Financial,Financials,10,7,70.0,0.34,1.11
+PINS,Pinterest,Communication Services,11,7,63.6,0.45,1.1
+OSK,Oshkosh,Industrials,11,7,63.6,0.33,1.08
+BFH,"Bread Financial Holdings, Inc.",Financials,17,11,64.7,0.11,1.03
+AGNT,"eXp World Holdings, Inc.",Real Estate,29,19,65.5,0.1,1.03
+ELF,e.l.f. Beauty,Consumer Staples,18,11,61.1,0.01,1.0
+OPCH,Option Care Health,Health Care,18,10,55.6,-0.06,0.99
+NOV,NOV Inc.,Energy,10,7,70.0,-0.1,0.97
+SAIC,Science Applications Intl Corp,Industrials,12,9,75.0,-0.1,0.96
+AA,Alcoa,Materials,25,16,64.0,-0.18,0.95
+LNTH,Lantheus Holdings,Health Care,11,7,63.6,-0.28,0.92
+NTNX,Nutanix,Information Technology,11,7,63.6,-0.49,0.89
+AMR,"Alpha Metallurgical Resources, Inc.",Materials,17,9,52.9,-0.55,0.88
 AM,Antero Midstream,Energy,10,5,50.0,-0.7,0.86
-DXPE,"DXP Enterprises, Inc.",Industrials,13,7,53.8,-0.71,0.85
-ARWR,Arrowhead Pharmaceuticals,Health Care,10,6,60.0,-1.05,0.83
-SM,SM Energy Company,Energy,23,11,47.8,-1.13,0.79
-LZ,"LegalZoom.com, Inc.",Industrials,10,5,50.0,-1.15,0.77
-PRG,"PROG Holdings, Inc.",Financials,12,6,50.0,-1.49,0.73
-CLSK,"CleanSpark, Inc.",Information Technology,23,6,26.1,-2.1,0.73
-TDW,"Tidewater, Inc.",Energy,18,8,44.4,-1.96,0.67
-DY,Dycom Industries,Industrials,11,6,54.5,-2.0,0.63
-SABR,Sabre,Consumer Discretionary,11,3,27.3,-2.74,0.63
-MARA,"MARA Holdings, Inc.",Information Technology,31,10,32.3,-2.98,0.61
-VTOL,Bristow Group Inc.,Energy,10,6,60.0,-1.62,0.59
-VICR,Vicor Corporation,Industrials,12,7,58.3,-1.86,0.59
-ESI,Element Solutions,Materials,10,5,50.0,-2.1,0.59
-KOP,"Koppers Holdings, Inc.",Materials,10,3,30.0,-3.24,0.56
-LBRT,"Liberty Energy, Inc.",Energy,10,4,40.0,-2.8,0.53
-STRL,Sterling Infrastructure,Industrials,10,3,30.0,-3.55,0.49
-TALO,"Talos Energy, Inc.",Energy,10,4,40.0,-3.53,0.45
-PR,Permian Resources,Energy,17,6,35.3,-3.61,0.44
-CHRD,Chord Energy,Energy,20,7,35.0,-6.63,0.33
-OVV,Ovintiv,Energy,13,4,30.8,-5.15,0.26
-BTU,"Peabody Energy, Inc.",Energy,12,3,25.0,-6.73,0.21
-PBF,PBF Energy,Energy,10,3,30.0,-5.9,0.16
+BOOT,"Boot Barn Holdings, Inc.",Consumer Discretionary,11,6,54.5,-0.74,0.84
+WEX,WEX Inc.,Financials,15,9,60.0,-0.74,0.83
+SMTC,Semtech,Information Technology,12,5,41.7,-1.01,0.83
+VNOM,Viper Energy,Energy,15,9,60.0,-0.7,0.82
+M,Macy's,Consumer Discretionary,11,6,54.5,-0.85,0.82
+VNO,Vornado Realty Trust,Real Estate,10,5,50.0,-0.89,0.82
+MTZ,MasTec,Industrials,15,9,60.0,-0.77,0.81
+DINO,HF Sinclair,Energy,13,8,61.5,-0.82,0.79
+DY,Dycom Industries,Industrials,23,14,60.9,-0.89,0.79
+STRL,Sterling Infrastructure,Industrials,24,13,54.2,-0.99,0.78
+MTG,MGIC Investment Corporation,Financials,12,7,58.3,-0.99,0.76
+OC,Owens Corning,Industrials,13,9,69.2,-0.83,0.75
+AMG,Affiliated Managers Group,Financials,10,7,70.0,-0.86,0.75
+ALGT,Allegiant Travel Company,Industrials,25,14,56.0,-1.13,0.74
+SFM,Sprouts Farmers Market,Consumer Staples,12,8,66.7,-0.96,0.72
+AVNT,Avient,Materials,14,8,57.1,-1.32,0.71
+AAL,American Airlines Group,Industrials,22,14,63.6,-1.16,0.7
+ADAM,"Adamas Trust, Inc.",Real Estate,12,7,58.3,-1.46,0.69
+AAON,AAON,Industrials,11,8,72.7,-0.87,0.68
+MTSI,MACOM Technology Solutions,Information Technology,10,4,40.0,-1.71,0.67
+XPO,"XPO, Inc.",Industrials,24,15,62.5,-1.29,0.66
+WAL,Western Alliance Bancorporation,Financials,14,7,50.0,-1.84,0.64
+SF,Stifel,Financials,10,4,40.0,-2.27,0.64
+ARCB,ArcBest Corp.,Industrials,21,14,66.7,-1.26,0.62
+ANIP,"ANI Pharmaceuticals, Inc.",Health Care,17,9,52.9,-1.86,0.62
+ARWR,Arrowhead Pharmaceuticals,Health Care,18,9,50.0,-2.34,0.62
+GKOS,Glaukos,Health Care,15,8,53.3,-1.81,0.61
+ALK,Alaska Air Group,Industrials,15,9,60.0,-1.8,0.59
+CROX,Crocs,Consumer Discretionary,12,7,58.3,-1.94,0.57
+PR,Permian Resources,Energy,28,13,46.4,-2.58,0.52
+BTU,"Peabody Energy, Inc.",Energy,31,17,54.8,-2.48,0.5
+BANC,"Banc Of California, Inc.",Financials,11,6,54.5,-2.32,0.49
+OVV,Ovintiv,Energy,23,11,47.8,-2.73,0.49
+PBF,PBF Energy,Energy,28,15,53.6,-2.56,0.46
+VICR,Vicor Corporation,Industrials,32,16,50.0,-3.02,0.41
+CHRD,Chord Energy,Energy,40,18,45.0,-4.39,0.4
+TKR,Timken,Industrials,11,5,45.5,-3.8,0.35
+KEX,Kirby Corporation,Industrials,11,5,45.5,-5.05,0.23
+ABR,Arbor Realty Trust,Financials,10,4,40.0,-4.13,0.2
+R,Ryder,Industrials,10,5,50.0,-4.14,0.2
+ACAD,Acadia Pharmaceuticals,Health Care,15,5,33.3,-5.59,0.2
+SITM,SiTime,Information Technology,10,3,30.0,-5.69,0.19
