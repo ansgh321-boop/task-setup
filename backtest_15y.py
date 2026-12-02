@@ -4,14 +4,15 @@ import requests
 import pandas as pd
 import yfinance as yf
 
-# 섹터별 20일 이격도 과매도 기준 (강화: 고변동성 85, 일반 90)
+# 섹터별 20일 이격도 과매도 기준 (고변동성 85, 일반 90)
 HIGH_VOL_SECTORS = {
     "Information Technology",
     "Communication Services",
     "Consumer Discretionary",
 }
 
-HARD_STOP_PCT = 0.05  # 매수가 대비 장중 5% 하락 시 즉시 손절
+ADD_BUY_DROP_PCT = 0.10    # 1차 매수가 대비 -10% 도달 시 나머지 50% 투입
+STOP_AFTER_2ND_PCT = 0.05  # 2차 매수가 대비 -5% 추가 하락 시 전량 손절
 
 
 def get_sp500_info() -> pd.DataFrame:
@@ -27,13 +28,14 @@ def get_sp500_info() -> pd.DataFrame:
     return df[["Ticker", "Security", "GICS Sector"]]
 
 
-def run_backtest_single(t_df: pd.DataFrame, threshold: float) -> tuple[dict | None, list[float]]:
+def run_backtest_single(
+    t_df: pd.DataFrame, threshold: float
+) -> tuple[dict | None, list[tuple[float, str]]]:
     if len(t_df) < 100:
         return None, []
 
     close = t_df["Close"]
     ma20 = close.rolling(window=20).mean()
-    ma50 = close.rolling(window=50).mean()
     disp20 = (close / ma20) * 100
 
     ema12 = close.ewm(span=12, adjust=False).mean()
@@ -47,53 +49,73 @@ def run_backtest_single(t_df: pd.DataFrame, threshold: float) -> tuple[dict | No
     lows = t_df["Low"].values
     closes = close.values
     ma20_vals = ma20.values
-    ma50_vals = ma50.values
     disp20_vals = disp20.values
     hist_vals = hist.values
 
-    trades = []
-    in_position = False
-    entry_price = 0.0
+    # (총 시드 대비 수익률 %, 결과 유형)
+    trades: list[tuple[float, str]] = []
+    stage = 0  # 0: 미보유, 1: 1차 매수(50%), 2: 2차 물타기 완료(100%)
+    entry1 = 0.0
+    shares1 = 0.0
+    avg_price = 0.0
     stop_loss = 0.0
-    hard_stop = 0.0
 
     for i in range(55, len(t_df)):
-        if pd.isna(ma50_vals[i - 5]) or pd.isna(disp20_vals[i - 2]):
+        if pd.isna(disp20_vals[i - 2]):
             continue
 
         o, h, l, c = opens[i], highs[i], lows[i], closes[i]
 
-        if in_position:
-            # 1) 비상 손절: 매수가 대비 장중 -5% 도달 시 즉시 손절 (보수적 우선 체크)
-            if l <= hard_stop:
-                exit_price = min(o, hard_stop)
-                trades.append((exit_price - entry_price) / entry_price * 100)
-                in_position = False
-            # 2) 목표 매도: 장중 20일선 도달 시 전량 매도
+        if stage == 1:
+            add_trigger = entry1 * (1.0 - ADD_BUY_DROP_PCT)
+
+            # 1차 보유 중 -10% 도달 시 나머지 시드 50% 투입
+            if l <= add_trigger:
+                entry2 = min(o, add_trigger)
+                shares2 = 0.5 / entry2
+                total_shares = shares1 + shares2
+                avg_price = 1.0 / total_shares
+                stop_loss = entry2 * (1.0 - STOP_AFTER_2ND_PCT)
+                stage = 2
+
+                # 같은 날 극단적 급락으로 2차 매수가 대비 -5%까지 이탈한 경우
+                if l <= stop_loss:
+                    exit_price = min(o, stop_loss)
+                    ret_pct = (exit_price - avg_price) / avg_price * 100
+                    trades.append((ret_pct, "stop_loss"))
+                    stage = 0
+            # 1차 보유 중 20일선 도달 시 전량 익절 (시드 50%만 투입되었으므로 총 시드 대비 수익률 계산)
             elif h >= ma20_vals[i]:
                 exit_price = max(o, ma20_vals[i])
-                trades.append((exit_price - entry_price) / entry_price * 100)
-                in_position = False
-            # 3) 기본 손절: 종가가 기준 캔들 저가 아래로 마감할 때 손절
-            elif c < stop_loss:
-                trades.append((c - entry_price) / entry_price * 100)
-                in_position = False
+                ret_pct = 0.5 * ((exit_price - entry1) / entry1) * 100
+                trades.append((ret_pct, "win_1st"))
+                stage = 0
             continue
 
-        # 조건 1: 50일 이동평균선 상승 추세 (5거래일 전 대비 상승)
-        ma50_uptrend = ma50_vals[i] > ma50_vals[i - 5]
+        if stage == 2:
+            # 보수적 우선 체크: 2차 매수가 대비 -5% 손절
+            if l <= stop_loss:
+                exit_price = min(o, stop_loss)
+                ret_pct = (exit_price - avg_price) / avg_price * 100
+                trades.append((ret_pct, "stop_loss"))
+                stage = 0
+            # 20일선 도달 시 전량 매도
+            elif h >= ma20_vals[i]:
+                exit_price = max(o, ma20_vals[i])
+                ret_pct = (exit_price - avg_price) / avg_price * 100
+                outcome = "win_2nd" if ret_pct > 0 else "loss_2nd_ma20"
+                trades.append((ret_pct, outcome))
+                stage = 0
+            continue
 
-        # 조건 2: 20일 이격도 3거래일 연속 과매도 (고변동성 85 / 일반 90 이하)
+        # 진입 조건 (50일선 상승 필터 제거)
         oversold_3d = (
             disp20_vals[i - 2] <= threshold
             and disp20_vals[i - 1] <= threshold
             and disp20_vals[i] <= threshold
         )
-
-        # 조건 3: MACD 음수 히스토그램 축소
         macd_shrinking = (hist_vals[i] < 0) and (hist_vals[i] > hist_vals[i - 1])
 
-        # 조건 4: 하락 멈춤 캔들 (긴 아래꼬리 또는 전저점 지지 양봉)
         candle_range = h - l
         lower_wick = min(o, c) - l
         body = abs(c - o)
@@ -104,24 +126,24 @@ def run_backtest_single(t_df: pd.DataFrame, threshold: float) -> tuple[dict | No
         )
         is_bullish_hold = (c > o) and (l >= lows[i - 1] * 0.995)
 
-        if ma50_uptrend and oversold_3d and macd_shrinking and (is_long_lower_wick or is_bullish_hold):
-            in_position = True
-            entry_price = c
-            stop_loss = l
-            hard_stop = entry_price * (1.0 - HARD_STOP_PCT)
+        if oversold_3d and macd_shrinking and (is_long_lower_wick or is_bullish_hold):
+            stage = 1
+            entry1 = c
+            shares1 = 0.5 / entry1
 
     if not trades:
         return None, []
 
-    wins = [r for r in trades if r > 0]
-    losses = [r for r in trades if r <= 0]
-    win_rate = (len(wins) / len(trades)) * 100
-    avg_return = sum(trades) / len(trades)
+    rets = [r for r, _ in trades]
+    wins = [r for r in rets if r > 0]
+    losses = [r for r in rets if r <= 0]
+    win_rate = (len(wins) / len(rets)) * 100
+    avg_return = sum(rets) / len(rets)
     total_loss = abs(sum(losses))
     profit_factor = (sum(wins) / total_loss) if total_loss > 0 else 99.0
 
     stats = {
-        "Trades": len(trades),
+        "Trades": len(rets),
         "Wins": len(wins),
         "Win_Rate(%)": round(win_rate, 1),
         "Avg_Return(%)": round(avg_return, 2),
@@ -136,9 +158,9 @@ def main():
     sector_map = dict(zip(sp500_df["Ticker"], sp500_df["GICS Sector"]))
     name_map = dict(zip(sp500_df["Ticker"], sp500_df["Security"]))
 
-    print(f"총 {len(tickers)}개 S&P 500 종목 개선 조건(이중 손절) 15년 백테스트 시작...")
+    print(f"총 {len(tickers)}개 S&P 500 종목 분할매수(50/50) 15년 백테스트 시작...")
     results = []
-    all_trades = []
+    all_trades: list[tuple[float, str]] = []
 
     chunk_size = 100
     for start in range(0, len(tickers), chunk_size):
@@ -187,20 +209,26 @@ def main():
 
     if res_df.empty or not all_trades:
         with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f:
-            f.write("개선된 백테스트 조건을 충족한 거래 기록이 없습니다.\n")
+            f.write("백테스트 조건을 충족한 거래 기록이 없습니다.\n")
         return
 
-    total_wins = [r for r in all_trades if r > 0]
-    total_losses = [r for r in all_trades if r <= 0]
-    overall_wr = (len(total_wins) / len(all_trades)) * 100
-    overall_avg = sum(all_trades) / len(all_trades)
+    all_rets = [r for r, _ in all_trades]
+    total_wins = [r for r in all_rets if r > 0]
+    total_losses = [r for r in all_rets if r <= 0]
+    overall_wr = (len(total_wins) / len(all_rets)) * 100
+    overall_avg = sum(all_rets) / len(all_rets)
     overall_pf = (sum(total_wins) / abs(sum(total_losses))) if total_losses else 99.0
 
-    filtered = res_df[res_df["Trades"] >= 5].copy()
-    min_trades_label = 5
+    win_1st_cnt = sum(1 for _, o in all_trades if o == "win_1st")
+    win_2nd_cnt = sum(1 for _, o in all_trades if o == "win_2nd")
+    stop_cnt = sum(1 for _, o in all_trades if o == "stop_loss")
+
+    # 10회 이상 매매된 종목 우선 정렬 (부족 시 5회 이상)
+    filtered = res_df[res_df["Trades"] >= 10].copy()
+    min_trades_label = 10
     if len(filtered) < 10:
-        filtered = res_df[res_df["Trades"] >= 3].copy()
-        min_trades_label = 3
+        filtered = res_df[res_df["Trades"] >= 5].copy()
+        min_trades_label = 5
 
     filtered = filtered.sort_values(
         by=["Win_Rate(%)", "Profit_Factor", "Avg_Return(%)"],
@@ -210,11 +238,14 @@ def main():
     filtered.to_csv("data/backtest_15y_results.csv", index=False, encoding="utf-8-sig")
 
     summary_lines = [
-        "=== S&P 500 개선 조건 15년 백테스트 결과 ===",
-        "조건: 종가 손절 + 장중 -5% 비상 손절 / 이격도 85·90 이하 3일 / 50일선 상승 추세",
+        "=== S&P 500 분할매수(50/50) 15년 백테스트 결과 ===",
+        "조건: 50일선 제외 / 이격도 85·90 이하 3일 / 1차 50% → -10% 2차 50% → 2차 대비 -5% 손절",
         "",
-        "[S&P 500 전체 통합 성적]",
-        f"- 총 매매 횟수: {len(all_trades)}회 (승: {len(total_wins)}회)",
+        "[S&P 500 전체 통합 성적 (총 시드머니 기준)]",
+        f"- 총 매매 횟수: {len(all_rets)}회 (승: {len(total_wins)}회)",
+        f"  · 1차 매수 후 바로 20일선 익절: {win_1st_cnt}회",
+        f"  · 2차 물타기 후 20일선 익절: {win_2nd_cnt}회",
+        f"  · 2차 매수가 대비 -5% 손절: {stop_cnt}회",
         f"- 전체 승률: {overall_wr:.1f}%",
         f"- 1회 평균 수익률: {overall_avg:.2f}%",
         f"- 전체 손익비(PF): {overall_pf:.2f}",
