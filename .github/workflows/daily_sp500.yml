@@ -46,5 +46,5 @@ jobs:
           subject: "[S&P 500 자동 추적] 오늘의 매수 후보 리포트"
           to: ${{ secrets.GMAIL_USER }}
           from: "S&P500 Tracker <${{ secrets.GMAIL_USER }}>"
-          body: file://data/latest_candidates.csv
+          body: file://data/daily_report_summary.txt
           attachments: data/latest_candidates.csv
