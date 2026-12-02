@@ -1,0 +1,423 @@
+﻿Ticker,Name,Sector,Trades,Wins,Win_Rate(%),Avg_Return(%),Profit_Factor
+PGR,Progressive Corporation,Financials,11,7,63.6,2.56,5.47
+HWM,Howmet Aerospace,Industrials,26,16,61.5,2.57,2.13
+FRT,Federal Realty Investment Trust,Real Estate,20,12,60.0,1.16,2.0
+STE,Steris,Health Care,19,11,57.9,2.24,4.83
+CNP,CenterPoint Energy,Utilities,14,8,57.1,4.08,5.76
+GD,General Dynamics,Industrials,14,8,57.1,2.26,2.61
+UNH,UnitedHealth Group,Health Care,24,13,54.2,2.09,3.66
+ULTA,Ulta Beauty,Consumer Discretionary,16,8,50.0,3.12,5.2
+CHD,Church & Dwight,Consumer Staples,14,7,50.0,1.55,3.64
+KMB,Kimberly-Clark,Consumer Staples,14,7,50.0,1.22,2.78
+WMT,Walmart,Consumer Staples,14,7,50.0,1.31,2.77
+WDC,Western Digital,Information Technology,30,15,50.0,2.63,2.52
+EME,Emcor,Industrials,24,12,50.0,1.37,1.96
+PH,Parker Hannifin,Industrials,38,19,50.0,1.04,1.61
+GEV,GE Vernova,Industrials,12,6,50.0,1.31,1.52
+WRB,W. R. Berkley Corporation,Financials,12,6,50.0,-0.58,0.81
+VRT,Vertiv,Industrials,41,20,48.8,2.65,2.09
+AJG,Arthur J. Gallagher & Co.,Financials,21,10,47.6,0.89,1.84
+AME,Ametek,Industrials,21,10,47.6,-0.56,0.78
+TMO,Thermo Fisher Scientific,Health Care,19,9,47.4,0.96,1.88
+PM,Philip Morris International,Consumer Staples,19,9,47.4,0.85,1.57
+SYY,Sysco,Consumer Staples,17,8,47.1,3.9,5.31
+ACGL,Arch Capital Group,Financials,17,8,47.1,0.96,1.6
+CVX,Chevron Corporation,Energy,32,15,46.9,0.28,1.13
+AEE,Ameren,Utilities,15,7,46.7,2.4,4.97
+DOV,Dover Corporation,Industrials,30,14,46.7,1.44,1.75
+MDLZ,Mondelez International,Consumer Staples,15,7,46.7,0.49,1.29
+LLY,Lilly (Eli),Health Care,28,13,46.4,1.81,3.05
+WELL,Welltower,Real Estate,28,13,46.4,1.64,2.55
+AKAM,Akamai Technologies,Information Technology,13,6,46.2,2.31,5.65
+FLEX,Flex Ltd.,Information Technology,13,6,46.2,2.93,2.95
+ABNB,Airbnb,Consumer Discretionary,13,6,46.2,1.89,1.87
+TKO,TKO Group Holdings,Communication Services,13,6,46.2,2.17,1.8
+CARR,Carrier Global,Industrials,24,11,45.8,1.71,3.15
+UBER,Uber,Industrials,48,22,45.8,1.92,2.29
+DVA,DaVita,Health Care,48,22,45.8,0.73,1.46
+CRL,Charles River Laboratories,Health Care,44,20,45.5,1.44,1.95
+MSCI,MSCI,Financials,33,15,45.5,0.9,1.55
+ADBE,Adobe Inc.,Information Technology,11,5,45.5,1.01,1.48
+LVS,Las Vegas Sands,Consumer Discretionary,11,5,45.5,-0.3,0.93
+OKE,Oneok,Energy,40,18,45.0,1.73,2.15
+MCO,Moody's Corporation,Financials,29,13,44.8,0.87,1.47
+MET,MetLife,Financials,34,15,44.1,1.38,1.79
+MCK,McKesson,Health Care,32,14,43.8,0.38,1.24
+CPAY,Corpay,Financials,44,19,43.2,1.12,1.71
+VST,Vistra Corp.,Utilities,37,16,43.2,0.63,1.31
+XEL,Xcel Energy,Utilities,14,6,42.9,2.3,4.78
+ED,Consolidated Edison,Utilities,14,6,42.9,1.92,3.72
+EFX,Equifax,Industrials,42,18,42.9,1.14,1.9
+LMT,Lockheed Martin,Industrials,21,9,42.9,0.85,1.59
+GWW,W. W. Grainger,Industrials,28,12,42.9,0.77,1.53
+HIG,Hartford (The),Financials,14,6,42.9,0.17,1.07
+MDT,Medtronic,Health Care,21,9,42.9,-0.0,1.0
+WMB,Williams Companies,Energy,40,17,42.5,1.66,1.97
+FANG,Diamondback Energy,Energy,66,28,42.4,1.19,1.62
+ECL,Ecolab,Materials,19,8,42.1,0.3,1.16
+NOC,Northrop Grumman,Industrials,19,8,42.1,0.22,1.14
+CINF,Cincinnati Financial,Financials,19,8,42.1,-0.04,0.99
+ES,Eversource Energy,Utilities,31,13,41.9,1.48,3.64
+ETN,Eaton Corporation,Industrials,43,18,41.9,0.38,1.23
+CL,Colgate-Palmolive,Consumer Staples,12,5,41.7,0.48,1.87
+KIM,Kimco Realty,Real Estate,36,15,41.7,0.97,1.72
+APO,Apollo Global Management,Financials,60,25,41.7,1.03,1.61
+SPG,Simon Property Group,Real Estate,24,10,41.7,-0.4,0.83
+WM,Waste Management,Industrials,12,5,41.7,-0.6,0.76
+GL,Globe Life,Financials,17,7,41.2,1.22,1.54
+APA,APA Corporation,Energy,95,39,41.1,1.01,1.6
+BE,Bloom Energy,Industrials,90,37,41.1,1.54,1.54
+EW,Edwards Lifesciences,Health Care,39,16,41.0,1.25,2.07
+STX,Seagate Technology,Information Technology,22,9,40.9,2.15,2.28
+HII,Huntington Ingalls Industries,Industrials,37,15,40.5,0.8,1.54
+PRU,Prudential Financial,Financials,42,17,40.5,0.78,1.43
+TXT,Textron,Industrials,42,17,40.5,0.11,1.05
+COP,ConocoPhillips,Energy,47,19,40.4,1.02,1.58
+FIX,Comfort Systems USA,Industrials,52,21,40.4,0.92,1.52
+HBAN,Huntington Bancshares,Financials,47,19,40.4,0.22,1.13
+ABBV,AbbVie,Health Care,30,12,40.0,1.46,2.73
+PSX,Phillips 66,Energy,55,22,40.0,1.39,1.97
+SO,Southern Company,Utilities,10,4,40.0,1.15,1.64
+SWK,Stanley Black & Decker,Industrials,50,20,40.0,0.69,1.45
+VRSK,Verisk Analytics,Industrials,35,14,40.0,0.55,1.4
+CI,Cigna,Health Care,35,14,40.0,0.47,1.32
+IBM,IBM,Information Technology,10,4,40.0,0.84,1.23
+MLM,Martin Marietta Materials,Materials,35,14,40.0,0.43,1.23
+FTV,Fortive,Industrials,25,10,40.0,0.18,1.11
+MA,Mastercard,Financials,20,8,40.0,0.18,1.07
+SNA,Snap-on,Industrials,20,8,40.0,-0.64,0.73
+SLB,Schlumberger,Energy,68,27,39.7,0.52,1.33
+HOOD,Robinhood Markets,Financials,43,17,39.5,0.99,1.42
+IQV,IQVIA,Health Care,33,13,39.4,-0.25,0.91
+CNC,Centene Corporation,Health Care,56,22,39.3,1.5,2.35
+CASY,Casey's,Consumer Staples,23,9,39.1,0.56,1.45
+HST,Host Hotels & Resorts,Real Estate,41,16,39.0,0.46,1.3
+RCL,Royal Caribbean Group,Consumer Discretionary,18,7,38.9,6.24,3.22
+SRE,Sempra,Utilities,18,7,38.9,1.34,2.23
+PLD,Prologis,Real Estate,36,14,38.9,0.61,1.4
+HAL,Halliburton,Energy,85,33,38.8,1.15,1.72
+FCX,Freeport-McMoRan,Materials,106,41,38.7,0.79,1.37
+GNRC,Generac,Industrials,75,29,38.7,0.29,1.15
+MPC,Marathon Petroleum,Energy,70,27,38.6,0.95,1.57
+ZTS,Zoetis,Health Care,26,10,38.5,0.49,1.39
+EIX,Edison International,Utilities,26,10,38.5,-0.0,1.0
+USB,U.S. Bancorp,Financials,26,10,38.5,-0.35,0.86
+ADSK,Autodesk,Information Technology,13,5,38.5,-0.73,0.76
+INCY,Incyte,Health Care,68,26,38.2,0.88,1.58
+JBHT,J.B. Hunt,Industrials,34,13,38.2,-0.21,0.87
+CBOE,Cboe Global Markets,Financials,21,8,38.1,1.65,2.67
+CEG,Constellation Energy,Utilities,21,8,38.1,0.94,1.71
+SW,Smurfit Westrock,Materials,21,8,38.1,0.62,1.42
+BRO,Brown & Brown,Financials,21,8,38.1,-0.11,0.93
+HUM,Humana,Health Care,50,19,38.0,1.35,2.17
+FISV,Fiserv,Financials,29,11,37.9,0.61,1.41
+AIZ,Assurant,Financials,29,11,37.9,0.61,1.36
+TROW,T. Rowe Price,Financials,29,11,37.9,0.03,1.01
+C,Citigroup,Financials,45,17,37.8,0.53,1.3
+MNST,Monster Beverage,Consumer Staples,37,14,37.8,-0.39,0.82
+EOG,EOG Resources,Energy,53,20,37.7,-0.02,0.99
+SHW,Sherwin-Williams,Materials,24,9,37.5,0.8,1.71
+TRGP,Targa Resources,Energy,56,21,37.5,1.11,1.46
+SYF,Synchrony Financial,Financials,48,18,37.5,0.8,1.43
+PEG,Public Service Enterprise Group,Utilities,16,6,37.5,0.53,1.33
+CMG,Chipotle Mexican Grill,Consumer Discretionary,16,6,37.5,0.81,1.3
+PKG,Packaging Corporation of America,Materials,24,9,37.5,-0.41,0.77
+EG,Everest Group,Financials,24,9,37.5,-0.64,0.72
+VTR,Ventas,Real Estate,43,16,37.2,1.09,1.79
+UHS,Universal Health Services,Health Care,43,16,37.2,0.89,1.61
+PWR,Quanta Services,Industrials,43,16,37.2,0.87,1.56
+J,Jacobs Solutions,Industrials,35,13,37.1,0.76,1.61
+TWLO,Twilio,Information Technology,35,13,37.1,1.01,1.35
+MAS,Masco,Industrials,35,13,37.1,0.18,1.1
+EMR,Emerson Electric,Industrials,35,13,37.1,-0.3,0.84
+ON,ON Semiconductor,Information Technology,27,10,37.0,2.25,1.95
+TDG,TransDigm Group,Industrials,27,10,37.0,0.65,1.48
+PFE,Pfizer,Health Care,27,10,37.0,0.27,1.18
+OXY,Occidental Petroleum,Energy,65,24,36.9,1.11,1.76
+VMC,Vulcan Materials Company,Materials,38,14,36.8,0.89,1.72
+MTD,Mettler Toledo,Health Care,38,14,36.8,0.56,1.4
+DE,Deere & Company,Industrials,30,11,36.7,1.61,2.81
+JPM,JPMorgan Chase,Financials,30,11,36.7,0.05,1.03
+RF,Regions Financial Corporation,Financials,52,19,36.5,-0.14,0.93
+INVH,Invitation Homes,Real Estate,11,4,36.4,1.22,1.74
+IVZ,Invesco,Financials,55,20,36.4,-0.01,1.0
+CCI,Crown Castle,Real Estate,36,13,36.1,0.93,1.9
+ROL,"Rollins, Inc.",Industrials,36,13,36.1,0.74,1.7
+IRM,Iron Mountain,Real Estate,36,13,36.1,0.11,1.07
+PFG,Principal Financial Group,Financials,36,13,36.1,-0.63,0.74
+DVN,Devon Energy,Energy,86,31,36.0,0.66,1.31
+JBL,Jabil,Information Technology,14,5,35.7,1.07,1.85
+COST,Costco,Consumer Staples,14,5,35.7,0.78,1.69
+CF,CF Industries,Materials,70,25,35.7,0.7,1.51
+FICO,Fair Isaac,Information Technology,14,5,35.7,1.37,1.45
+BBY,Best Buy,Consumer Discretionary,14,5,35.7,1.14,1.39
+ABT,Abbott Laboratories,Health Care,28,10,35.7,0.42,1.36
+XYL,Xylem Inc.,Industrials,42,15,35.7,0.04,1.03
+CCL,Carnival Corporation,Consumer Discretionary,28,10,35.7,-0.59,0.86
+MTB,M&T Bank,Financials,45,16,35.6,-0.16,0.92
+HUBB,Hubbell Incorporated,Industrials,31,11,35.5,0.85,1.62
+IDXX,Idexx Laboratories,Health Care,31,11,35.5,0.69,1.52
+MRNA,Moderna,Health Care,62,22,35.5,0.96,1.43
+CHRW,C.H. Robinson,Industrials,34,12,35.3,0.01,1.01
+ICE,Intercontinental Exchange,Financials,17,6,35.3,0.01,1.01
+MU,Micron Technology,Information Technology,20,7,35.0,1.95,1.76
+COF,Capital One,Financials,60,21,35.0,0.46,1.28
+NDSN,Nordson Corporation,Industrials,40,14,35.0,0.28,1.2
+EXE,Expand Energy,Energy,20,7,35.0,-0.12,0.93
+REG,Regency Centers,Real Estate,20,7,35.0,-0.41,0.76
+ISRG,Intuitive Surgical,Health Care,43,15,34.9,0.33,1.2
+IR,Ingersoll Rand,Industrials,43,15,34.9,-0.43,0.81
+WFC,Wells Fargo,Financials,46,16,34.8,-0.07,0.96
+CTAS,Cintas,Industrials,23,8,34.8,-0.15,0.92
+CBRE,CBRE Group,Real Estate,46,16,34.8,-0.58,0.78
+BIIB,Biogen,Health Care,49,17,34.7,0.53,1.45
+P,Everpure,Information Technology,26,9,34.6,2.18,2.12
+ANET,Arista Networks,Information Technology,26,9,34.6,0.2,1.09
+VLO,Valero Energy,Energy,61,21,34.4,0.64,1.35
+EQT,EQT Corporation,Energy,79,27,34.2,0.77,1.46
+TECH,Bio-Techne,Health Care,44,15,34.1,0.47,1.31
+ODFL,Old Dominion,Industrials,53,18,34.0,0.06,1.04
+FDX,FedEx,Industrials,47,16,34.0,-0.12,0.94
+RJF,Raymond James Financial,Financials,50,17,34.0,-0.53,0.77
+STLD,Steel Dynamics,Materials,65,22,33.8,0.56,1.36
+AEP,American Electric Power,Utilities,12,4,33.3,2.11,3.56
+GEHC,GE HealthCare,Health Care,12,4,33.3,1.45,3.17
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,33,11,33.3,4.37,2.64
+JKHY,Jack Henry & Associates,Financials,21,7,33.3,0.64,1.79
+LNT,Alliant Energy,Utilities,12,4,33.3,1.01,1.75
+LDOS,Leidos,Industrials,48,16,33.3,0.82,1.68
+EQIX,Equinix,Real Estate,42,14,33.3,0.61,1.52
+TSLA,"Tesla, Inc.",Consumer Discretionary,36,12,33.3,1.35,1.5
+AFL,Aflac,Financials,18,6,33.3,0.57,1.23
+LUV,Southwest Airlines,Industrials,63,21,33.3,0.23,1.13
+AON,Aon plc,Financials,24,8,33.3,0.16,1.11
+JCI,Johnson Controls,Industrials,27,9,33.3,0.11,1.07
+UNP,Union Pacific Corporation,Industrials,24,8,33.3,-0.06,0.97
+MS,Morgan Stanley,Financials,51,17,33.3,-0.27,0.87
+SYK,Stryker Corporation,Health Care,18,6,33.3,-0.34,0.86
+GS,Goldman Sachs,Financials,42,14,33.3,-0.29,0.84
+TFC,Truist Financial,Financials,42,14,33.3,-0.33,0.83
+ITW,Illinois Tool Works,Industrials,18,6,33.3,-1.08,0.59
+V,Visa Inc.,Financials,12,4,33.3,-1.41,0.59
+SMCI,Supermicro,Information Technology,58,19,32.8,1.9,1.71
+BEN,Franklin Resources,Financials,49,16,32.7,-0.03,0.98
+PNR,Pentair,Industrials,46,15,32.6,0.66,1.45
+CVS,CVS Health,Health Care,43,14,32.6,0.21,1.14
+ZBH,Zimmer Biomet,Health Care,40,13,32.5,0.55,1.49
+NRG,NRG Energy,Utilities,68,22,32.4,0.59,1.37
+FIS,Fidelity National Information Services,Financials,34,11,32.4,0.08,1.04
+BMY,Bristol Myers Squibb,Health Care,31,10,32.3,0.3,1.21
+KHC,Kraft Heinz,Consumer Staples,31,10,32.3,0.23,1.17
+DAL,Delta Air Lines,Industrials,62,20,32.3,-0.27,0.88
+LHX,L3Harris,Industrials,31,10,32.3,-0.26,0.87
+NUE,Nucor,Materials,59,19,32.2,0.11,1.06
+NDAQ,"Nasdaq, Inc.",Financials,25,8,32.0,0.1,1.06
+VTRS,Viatris,Health Care,69,22,31.9,0.3,1.19
+AMP,Ameriprise Financial,Financials,47,15,31.9,-0.28,0.86
+WAT,Waters Corporation,Health Care,44,14,31.8,0.3,1.2
+ADP,Automatic Data Processing,Industrials,22,7,31.8,-0.07,0.97
+PLTR,Palantir Technologies,Information Technology,22,7,31.8,-0.36,0.88
+BLK,BlackRock,Financials,44,14,31.8,-0.36,0.82
+BA,Boeing,Industrials,57,18,31.6,1.32,1.88
+TSN,Tyson Foods,Consumer Staples,38,12,31.6,0.5,1.38
+XOM,ExxonMobil,Energy,38,12,31.6,0.07,1.04
+HON,Honeywell Technologies,Industrials,19,6,31.6,-0.16,0.9
+BG,Bunge Global,Consumer Staples,51,16,31.4,0.16,1.11
+ECHO,EchoStar,Communication Services,16,5,31.2,1.91,1.97
+KR,Kroger,Consumer Staples,32,10,31.2,0.54,1.63
+CME,CME Group,Financials,16,5,31.2,0.65,1.43
+APTV,Aptiv,Consumer Discretionary,16,5,31.2,1.13,1.39
+MOS,Mosaic Company (The),Materials,93,29,31.2,0.44,1.27
+URI,United Rentals,Industrials,96,30,31.2,0.28,1.13
+BSX,Boston Scientific,Health Care,32,10,31.2,0.19,1.11
+CTSH,Cognizant,Information Technology,16,5,31.2,0.03,1.01
+KKR,KKR & Co.,Financials,64,20,31.2,-0.23,0.9
+CAH,Cardinal Health,Health Care,32,10,31.2,-0.67,0.67
+TPL,Texas Pacific Land Corporation,Energy,74,23,31.1,-0.11,0.94
+LII,Lennox International,Industrials,29,9,31.0,0.2,1.12
+KMI,Kinder Morgan,Energy,29,9,31.0,-0.01,1.0
+A,Agilent Technologies,Health Care,29,9,31.0,-0.1,0.94
+RVTY,Revvity,Health Care,42,13,31.0,-0.12,0.93
+COR,Cencora,Health Care,29,9,31.0,-0.17,0.86
+ALLE,Allegion,Industrials,29,9,31.0,-0.42,0.78
+BAC,Bank of America,Financials,55,17,30.9,-0.72,0.65
+DUK,Duke Energy,Utilities,13,4,30.8,0.67,1.44
+WTW,Willis Towers Watson,Financials,26,8,30.8,-0.18,0.89
+IEX,IDEX Corporation,Industrials,26,8,30.8,-0.65,0.7
+AIG,American International Group,Financials,26,8,30.8,-0.89,0.61
+PODD,Insulet Corporation,Health Care,75,23,30.7,0.41,1.23
+VEEV,Veeva Systems,Health Care,62,19,30.6,0.4,1.25
+FITB,Fifth Third Bancorp,Financials,49,15,30.6,-0.21,0.89
+CFG,Citizens Financial Group,Financials,49,15,30.6,-0.52,0.77
+LH,Labcorp,Health Care,23,7,30.4,0.62,1.61
+O,Realty Income,Real Estate,23,7,30.4,-0.79,0.59
+EXR,Extra Space Storage,Real Estate,33,10,30.3,0.6,1.49
+ILMN,"Illumina, Inc.",Health Care,83,25,30.1,-0.05,0.97
+EVRG,Evergy,Utilities,10,3,30.0,1.54,2.07
+HAS,Hasbro,Consumer Discretionary,10,3,30.0,2.09,1.88
+CRH,CRH plc,Materials,30,9,30.0,1.25,1.76
+SKYD,Skydance,Communication Services,30,9,30.0,0.6,1.29
+MKC,McCormick & Company,Consumer Staples,30,9,30.0,0.27,1.22
+PPL,PPL Corporation,Utilities,20,6,30.0,0.35,1.2
+BXP,"BXP, Inc.",Real Estate,40,12,30.0,-0.05,0.97
+DELL,Dell Technologies,Information Technology,20,6,30.0,-0.75,0.83
+APD,Air Products,Materials,30,9,30.0,-0.62,0.68
+VMRK,Vivmark Residential,Real Estate,20,6,30.0,-0.99,0.62
+BAX,Baxter International,Health Care,47,14,29.8,0.28,1.24
+DD,DuPont,Industrials,47,14,29.8,0.09,1.05
+ARE,Alexandria Real Estate Equities,Real Estate,47,14,29.8,-0.0,1.0
+AXON,Axon Enterprise,Industrials,91,27,29.7,0.2,1.1
+XYZ,"Block, Inc.",Financials,74,22,29.7,-0.22,0.92
+UAL,United Airlines Holdings,Industrials,88,26,29.5,-0.16,0.92
+PSA,Public Storage,Real Estate,17,5,29.4,1.09,2.06
+PCG,PG&E Corporation,Utilities,51,15,29.4,1.98,1.93
+STZ,Constellation Brands,Consumer Staples,34,10,29.4,0.88,1.58
+LYB,LyondellBasell,Materials,51,15,29.4,0.49,1.33
+BX,Blackstone Inc.,Financials,68,20,29.4,-0.39,0.83
+COO,Cooper Companies (The),Health Care,41,12,29.3,-0.57,0.66
+AMT,American Tower,Real Estate,31,9,29.0,0.68,1.68
+HSIC,Henry Schein,Health Care,31,9,29.0,0.08,1.04
+NTRS,Northern Trust,Financials,45,13,28.9,-0.61,0.68
+VRTX,Vertex Pharmaceuticals,Health Care,52,15,28.8,0.64,1.34
+DLTR,Dollar Tree,Consumer Staples,66,19,28.8,0.37,1.28
+MGM,MGM Resorts,Consumer Discretionary,14,4,28.6,2.74,1.66
+UDR,"UDR, Inc.",Real Estate,21,6,28.6,0.5,1.35
+EXC,Exelon,Utilities,28,8,28.6,0.32,1.28
+CPT,Camden Property Trust,Real Estate,28,8,28.6,0.26,1.16
+SPGI,S&P Global,Financials,28,8,28.6,-0.09,0.96
+ERIE,Erie Indemnity,Financials,35,10,28.6,-0.09,0.93
+EXPD,Expeditors International,Industrials,21,6,28.6,-0.21,0.88
+CSX,CSX Corporation,Industrials,28,8,28.6,-1.27,0.47
+REGN,Regeneron Pharmaceuticals,Health Care,60,17,28.3,0.2,1.13
+GE,GE Aerospace,Industrials,53,15,28.3,-0.33,0.85
+BNY,BNY Mellon,Financials,46,13,28.3,-0.71,0.63
+ELV,Elevance Health,Health Care,39,11,28.2,0.69,1.61
+COHR,Coherent Corp.,Information Technology,39,11,28.2,0.5,1.21
+CLX,Clorox,Consumer Staples,32,9,28.1,0.36,1.32
+TT,Trane Technologies,Industrials,25,7,28.0,0.42,1.37
+AMGN,Amgen,Health Care,25,7,28.0,-0.14,0.91
+IP,International Paper,Materials,50,14,28.0,-0.4,0.79
+DXCM,Dexcom,Health Care,86,24,27.9,0.31,1.16
+CRWD,CrowdStrike,Information Technology,18,5,27.8,0.91,1.3
+PTC,PTC Inc.,Information Technology,18,5,27.8,0.73,1.3
+MCHP,Microchip Technology,Information Technology,18,5,27.8,0.55,1.25
+SBAC,SBA Communications,Real Estate,36,10,27.8,0.21,1.17
+BKR,Baker Hughes,Energy,79,22,27.8,-0.78,0.66
+AOS,A. O. Smith,Industrials,40,11,27.5,0.44,1.36
+WST,West Pharmaceutical Services,Health Care,40,11,27.5,-0.08,0.96
+ALB,Albemarle Corporation,Materials,102,28,27.5,-0.19,0.9
+DG,Dollar General,Consumer Staples,33,9,27.3,0.6,1.5
+APP,AppLovin,Communication Services,33,9,27.3,0.27,1.08
+RMD,ResMed,Health Care,33,9,27.3,0.02,1.01
+AVY,Avery Dennison,Materials,22,6,27.3,-0.39,0.75
+FOXA,Fox Corporation (Class A),Communication Services,11,3,27.3,-2.15,0.52
+NEM,Newmont,Materials,85,23,27.1,0.01,1.01
+ADM,Archer Daniels Midland,Consumer Staples,37,10,27.0,-0.43,0.76
+HCA,HCA Healthcare,Health Care,37,10,27.0,-0.54,0.7
+PNC,PNC Financial Services,Financials,37,10,27.0,-0.88,0.59
+WAB,Wabtec,Industrials,52,14,26.9,-0.29,0.83
+WY,Weyerhaeuser,Real Estate,41,11,26.8,-0.45,0.75
+PNW,Pinnacle West Capital,Utilities,15,4,26.7,0.02,1.02
+AES,AES Corporation,Utilities,60,16,26.7,-0.11,0.94
+PCAR,Paccar,Industrials,30,8,26.7,-0.52,0.67
+COIN,Coinbase,Financials,57,15,26.3,-0.93,0.72
+TGT,Target Corporation,Consumer Staples,42,11,26.2,0.16,1.13
+AMCR,Amcor,Materials,23,6,26.1,0.26,1.26
+SJM,J.M. Smucker Company (The),Consumer Staples,23,6,26.1,0.09,1.09
+ALGN,Align Technology,Health Care,77,20,26.0,-0.25,0.88
+FDS,FactSet,Financials,50,13,26.0,-0.31,0.81
+EL,Estée Lauder Companies (The),Consumer Staples,58,15,25.9,-0.3,0.84
+PPG,PPG Industries,Materials,27,7,25.9,-0.6,0.7
+AXP,American Express,Financials,35,9,25.7,-0.9,0.68
+SCHW,Charles Schwab Corporation,Financials,51,13,25.5,-0.93,0.62
+WYNN,Wynn Resorts,Consumer Discretionary,24,6,25.0,2.14,1.75
+D,Dominion Energy,Utilities,16,4,25.0,0.51,1.34
+LITE,Lumentum,Information Technology,24,6,25.0,0.8,1.28
+FSLR,First Solar,Information Technology,36,9,25.0,0.11,1.05
+NFLX,Netflix,Communication Services,20,5,25.0,0.04,1.02
+IFF,International Flavors & Fragrances,Materials,52,13,25.0,-0.1,0.93
+INTU,Intuit,Information Technology,12,3,25.0,-0.59,0.78
+AMAT,Applied Materials,Information Technology,12,3,25.0,-0.87,0.73
+UPS,United Parcel Service,Industrials,40,10,25.0,-0.32,0.71
+F,Ford Motor Company,Consumer Discretionary,16,4,25.0,-1.18,0.67
+DDOG,Datadog,Information Technology,20,5,25.0,-1.17,0.64
+MO,Altria,Consumer Staples,24,6,25.0,-0.65,0.62
+DHR,Danaher Corporation,Health Care,28,7,25.0,-0.86,0.57
+DTE,DTE Energy,Utilities,12,3,25.0,-1.71,0.54
+PAYX,Paychex,Industrials,24,6,25.0,-1.11,0.5
+NSC,Norfolk Southern,Industrials,32,8,25.0,-0.99,0.49
+IBKR,Interactive Brokers,Financials,53,13,24.5,-0.53,0.73
+STT,State Street Corporation,Financials,53,13,24.5,-0.56,0.73
+AMD,Advanced Micro Devices,Information Technology,41,10,24.4,0.19,1.08
+DLR,Digital Realty,Real Estate,37,9,24.3,-0.39,0.7
+LULU,Lululemon Athletica,Consumer Discretionary,29,7,24.1,1.53,2.02
+HRL,Hormel Foods,Consumer Staples,29,7,24.1,-0.41,0.62
+DASH,DoorDash,Consumer Discretionary,21,5,23.8,-1.05,0.75
+CMI,Cummins,Industrials,42,10,23.8,-0.5,0.66
+BF-B,Brown–Forman,Consumer Staples,38,9,23.7,-0.12,0.92
+KEY,KeyCorp,Financials,55,13,23.6,-0.91,0.64
+MRVL,Marvell Technology,Information Technology,17,4,23.5,-0.46,0.85
+CSGP,CoStar Group,Real Estate,51,12,23.5,-0.25,0.84
+FAST,Fastenal,Industrials,34,8,23.5,-0.7,0.56
+SWKS,Skyworks Solutions,Information Technology,17,4,23.5,-1.6,0.49
+L,Loews Corporation,Financials,17,4,23.5,-2.4,0.37
+OTIS,Otis Worldwide,Industrials,13,3,23.1,-0.04,0.96
+NTAP,NetApp,Information Technology,13,3,23.1,-1.44,0.54
+BALL,Ball Corporation,Materials,35,8,22.9,-0.11,0.93
+CAT,Caterpillar Inc.,Industrials,57,13,22.8,-0.66,0.66
+NEE,NextEra Energy,Utilities,22,5,22.7,0.29,1.22
+GIS,General Mills,Consumer Staples,22,5,22.7,-0.24,0.79
+CIEN,Ciena,Information Technology,22,5,22.7,-0.76,0.67
+GILD,Gilead Sciences,Health Care,31,7,22.6,-0.04,0.96
+HSY,Hershey Company (The),Consumer Staples,18,4,22.2,0.11,1.08
+NOW,ServiceNow,Information Technology,18,4,22.2,-0.48,0.85
+PANW,Palo Alto Networks,Information Technology,18,4,22.2,-0.5,0.82
+MRK,Merck & Co.,Health Care,18,4,22.2,-0.31,0.77
+INTC,Intel,Information Technology,18,4,22.2,-2.11,0.44
+CPRT,Copart,Industrials,41,9,22.0,-1.06,0.51
+RTX,RTX Corporation,Industrials,32,7,21.9,-0.75,0.59
+FERG,Ferguson Enterprises,Industrials,23,5,21.7,-0.56,0.61
+ZBRA,Zebra Technologies,Information Technology,23,5,21.7,-1.2,0.53
+FTNT,Fortinet,Information Technology,14,3,21.4,-0.81,0.68
+PYPL,PayPal,Financials,56,12,21.4,-0.62,0.66
+MPWR,Monolithic Power Systems,Information Technology,14,3,21.4,-1.36,0.59
+ETR,Entergy,Utilities,19,4,21.1,0.26,1.19
+CVNA,Carvana,Consumer Discretionary,57,12,21.1,-0.05,0.99
+OKTA,"Okta, Inc.",Information Technology,19,4,21.1,-1.32,0.56
+DECK,Deckers Brands,Consumer Discretionary,24,5,20.8,0.67,1.46
+ESS,Essex Property Trust,Real Estate,24,5,20.8,0.21,1.13
+EXPE,Expedia Group,Consumer Discretionary,24,5,20.8,-0.19,0.93
+MMM,3M,Industrials,34,7,20.6,-0.36,0.72
+DOC,Healthpeak Properties,Real Estate,44,9,20.5,-0.54,0.71
+GPN,Global Payments,Financials,54,11,20.4,-0.91,0.55
+KDP,Keurig Dr Pepper,Consumer Staples,15,3,20.0,0.74,1.47
+MAA,Mid-America Apartment Communities,Real Estate,25,5,20.0,0.43,1.39
+AWK,American Water Works,Utilities,20,4,20.0,0.35,1.25
+DOW,Dow Inc.,Materials,30,6,20.0,-0.25,0.88
+FOX,Fox Corporation (Class B),Communication Services,10,2,20.0,-1.07,0.72
+META,Meta Platforms,Communication Services,10,2,20.0,-1.04,0.7
+IT,Gartner,Information Technology,10,2,20.0,-1.27,0.67
+DGX,Quest Diagnostics,Health Care,20,4,20.0,-0.62,0.53
+LIN,Linde plc,Materials,15,3,20.0,-1.59,0.39
+ARES,Ares Management,Financials,58,11,19.0,-0.92,0.59
+ATO,Atmos Energy,Utilities,11,2,18.2,-1.61,0.35
+NI,NiSource,Utilities,17,3,17.6,-1.66,0.39
+ALL,Allstate,Financials,23,4,17.4,-1.98,0.26
+BDX,Becton Dickinson,Health Care,18,3,16.7,-0.74,0.44
+ROK,Rockwell Automation,Industrials,44,7,15.9,-1.23,0.42
+FE,FirstEnergy,Utilities,32,5,15.6,-1.11,0.41
+BKNG,Booking Holdings,Consumer Discretionary,13,2,15.4,-0.53,0.79
+RDDT,Reddit,Communication Services,13,2,15.4,-2.38,0.34
+NVDA,Nvidia,Information Technology,15,2,13.3,-3.47,0.32
+CHTR,Charter Communications,Communication Services,16,2,12.5,-1.18,0.46
+MRSH,Marsh McLennan,Financials,16,2,12.5,-2.44,0.2
+FFIV,"F5, Inc.",Information Technology,17,2,11.8,-1.49,0.42
+TPR,"Tapestry, Inc.",Consumer Discretionary,17,2,11.8,-3.52,0.1
+WDAY,"Workday, Inc.",Information Technology,19,2,10.5,-1.8,0.44
+NKE,"Nike, Inc.",Consumer Discretionary,10,1,10.0,-1.93,0.36
+BR,Broadridge Financial Solutions,Industrials,20,2,10.0,-1.9,0.19
+RL,Ralph Lauren Corporation,Consumer Discretionary,11,1,9.1,-1.57,0.25
+CRM,Salesforce,Information Technology,12,1,8.3,-2.38,0.26
+ACN,Accenture,Information Technology,13,1,7.7,-2.14,0.35
+TER,Teradyne,Information Technology,22,1,4.5,-3.52,0.1
+SNDK,Sandisk,Information Technology,10,0,0.0,-6.44,0.0
