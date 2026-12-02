@@ -214,4 +214,118 @@ def format_summary_block(trade_list: list[tuple[float, str]]) -> str:
     stop_cnt = sum(1 for _, o in trade_list if o == "stop_loss")
     return (
         f"- 총 매매 횟수: {len(rets)}회 (승: {len(wins)}회)\n"
-        f"  · 20일선 절반 익절 + 5일선 추세
+        f"  · 20일선 절반 익절 + 5일선 추세 익절: {split_ma5}회\n"
+        f"  · 20일선 절반 익절 + 잔여 본전 청산: {split_be}회\n"
+        f"  · 총 시드 -10% 최종 손절: {stop_cnt}회\n"
+        f"- 전체 승률: {wr:.1f}%\n"
+        f"- 1회 평균 수익률: {avg:+.2f}%\n"
+        f"- 전체 손익비(PF): {pf:.2f}"
+    )
+
+
+def main():
+    r2k_df = get_russell2000_info()
+    tickers = r2k_df["Ticker"].tolist()
+    sector_map = dict(zip(r2k_df["Ticker"], r2k_df["Sector"]))
+    name_map = dict(zip(r2k_df["Ticker"], r2k_df["Name"]))
+
+    print(f"러셀 2000 상위 {len(tickers)}개 종목 (이격도 80/85 vs 85/90 비교) 15년 백테스트 시작...")
+    results_80_85 = []
+    trades_80_85: list[tuple[float, str]] = []
+    trades_85_90: list[tuple[float, str]] = []
+
+    chunk_size = 100
+    for start in range(0, len(tickers), chunk_size):
+        chunk = tickers[start : start + chunk_size]
+        print(f"데이터 다운로드 중: {start + 1} ~ {min(start + chunk_size, len(tickers))}번 종목")
+        data = yf.download(
+            chunk,
+            period="15y",
+            interval="1d",
+            auto_adjust=True,
+            progress=False,
+            threads=True,
+        )
+        if data.empty:
+            continue
+
+        is_multi = isinstance(data.columns, pd.MultiIndex)
+        for ticker in chunk:
+            try:
+                if is_multi:
+                    t_df = pd.DataFrame({
+                        "Open": data["Open"][ticker],
+                        "High": data["High"][ticker],
+                        "Low": data["Low"][ticker],
+                        "Close": data["Close"][ticker],
+                    }).dropna()
+                else:
+                    t_df = data[["Open", "High", "Low", "Close"]].dropna()
+            except KeyError:
+                continue
+
+            sector = str(sector_map.get(ticker, ""))
+            is_high_vol = sector in HIGH_VOL_SECTORS
+
+            # 1) 낮춘 기준 (고변동성 80 / 일반 85)
+            th_low = 80.0 if is_high_vol else 85.0
+            stats_low, tr_low = run_backtest_single(t_df, th_low)
+            if stats_low:
+                trades_80_85.extend(tr_low)
+                results_80_85.append({
+                    "Ticker": ticker,
+                    "Name": name_map.get(ticker, ""),
+                    "Sector": sector,
+                    **stats_low,
+                })
+
+            # 2) 기존 대형주 기준 (고변동성 85 / 일반 90)
+            th_base = 85.0 if is_high_vol else 90.0
+            _, tr_base = run_backtest_single(t_df, th_base)
+            if tr_base:
+                trades_85_90.extend(tr_base)
+
+    res_df = pd.DataFrame(results_80_85)
+    os.makedirs("data", exist_ok=True)
+
+    if res_df.empty or not trades_80_85:
+        with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f:
+            f.write("러셀 2000 백테스트 조건을 충족한 거래 기록이 없습니다.\n")
+        return
+
+    filtered = res_df[res_df["Trades"] >= 10].copy()
+    min_trades_label = 10
+    if len(filtered) < 10:
+        filtered = res_df[res_df["Trades"] >= 5].copy()
+        min_trades_label = 5
+
+    filtered = filtered.sort_values(
+        by=["Profit_Factor", "Avg_Return(%)", "Win_Rate(%)"],
+        ascending=[False, False, False],
+    ).reset_index(drop=True)
+
+    filtered.to_csv("data/backtest_15y_results.csv", index=False, encoding="utf-8-sig")
+
+    summary_lines = [
+        f"=== 러셀 2000 (상위 {len(tickers)}종목) 이격도 80/85 하향 15년 백테스트 결과 ===",
+        "조건: 비중 50:25:25 / 20일선(+2%↑) 절반익절 + 5일선 홀딩 / 총 시드 -10% 손절",
+        "",
+        "[1. 낮춘 기준 (고변동성 80 / 일반 85 이하 3일)]",
+        format_summary_block(trades_80_85),
+        "",
+        "[2. 비교용: 기존 S&P 500 기준 (고변동성 85 / 일반 90 이하 3일)]",
+        format_summary_block(trades_85_90),
+        "",
+        f"[3. 러셀 2000 (이격도 80/85) 손익비·수익률 TOP 10 기업 (최소 {min_trades_label}회 이상)]",
+        filtered.head(10).to_string(index=False),
+    ]
+    summary_text = "\n".join(summary_lines)
+
+    with open("data/backtest_15y_summary.txt", "w", encoding="utf-8") as f:
+        f.write(summary_text)
+
+    print(summary_text)
+
+
+if __name__ == "__main__":
+    main()
