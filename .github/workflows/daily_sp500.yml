@@ -34,3 +34,17 @@ jobs:
           git add data/
           git diff --staged --quiet || git commit -m "Update S&P 500 closing price & disparity ($(date +'%Y-%m-%d'))"
           git push
+
+      - name: Send candidates via Gmail
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.GMAIL_USER }}
+          password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          subject: "[S&P 500 자동 추적] 오늘의 매수 후보 리포트"
+          to: ${{ secrets.GMAIL_USER }}
+          from: "S&P500 Tracker <${{ secrets.GMAIL_USER }}>"
+          body: file://data/latest_candidates.csv
+          attachments: data/latest_candidates.csv
