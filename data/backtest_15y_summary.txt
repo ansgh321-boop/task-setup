@@ -1,36 +1,13 @@
-=== S&P 500 수익률 개선(①~④) 15년 백테스트 결과 ===
-조건: 비중 50:25:25 / 20일선(+2%↑) 절반익절 + 5일선 이탈 청산 / 총 시드 -10% 손절
+=== MACD 조건 완화별 15년 백테스트 비교 리포트 ===
 
-[1. S&P 500 전 종목 통합 성적 (개선 ①+②+③)]
-- 총 매매 횟수: 2420회 (승: 1624회)
-  · 20일선 절반 익절 + 5일선 추세 익절: 1364회
-  · 20일선 절반 익절 + 잔여 본전 청산: 266회
-  · 총 시드 -10% 최종 손절: 790회
-- 전체 승률: 67.1%
-- 1회 평균 수익률: 0.67%
-- 전체 손익비(PF): 1.20
+[1. S&P 500 전 종목 기준]
+- 기존 엄격 (오늘 > 어제): 총 2422회 | 승률 67.1% | 평균 +0.66% | PF 1.20
+- 옵션1: 15% 이상 급락가속 제외: 총 2811회 | 승률 65.0% | 평균 +0.49% | PF 1.14
+- 옵션2: 2일 내 한 번이라도 축소: 총 2436회 | 승률 66.9% | 평균 +0.64% | PF 1.19
+- 옵션3: 히스토그램 음수(<0)만 확인: 총 2876회 | 승률 65.0% | 평균 +0.59% | PF 1.16
 
-[2. 탄력성 검증 핵심 10종목군 압축 성적 (개선 ①+②+③+④)]
-- 총 매매 횟수: 133회 (승: 108회)
-- 전체 승률: 81.2%
-- 1회 평균 수익률: 2.52%
-- 전체 손익비(PF): 2.29
-
-[손익비·수익률 TOP 3 기업 (최소 10회 이상 매매)]
-Ticker        Name                 Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-   NRG  NRG Energy              Utilities      12    11         91.7           3.72           5.46
-  TSLA Tesla, Inc. Consumer Discretionary      10     8         80.0           6.21           4.10
-  DLTR Dollar Tree       Consumer Staples      10     9         90.0           2.20           3.20
-
-[참고: 상위 10개 기업 (최소 10회 이상 매매)]
-Ticker                         Name                 Sector  Trades  Wins  Win_Rate(%)  Avg_Return(%)  Profit_Factor
-   NRG                   NRG Energy              Utilities      12    11         91.7           3.72           5.46
-  TSLA                  Tesla, Inc. Consumer Discretionary      10     8         80.0           6.21           4.10
-  DLTR                  Dollar Tree       Consumer Staples      10     9         90.0           2.20           3.20
-   VRT                       Vertiv            Industrials      11     9         81.8           3.68           3.02
-  MRNA                      Moderna            Health Care      20    17         85.0           3.56           2.98
-  FANG           Diamondback Energy                 Energy      16    13         81.2           3.34           2.78
-    EL Estée Lauder Companies (The)       Consumer Staples      10     8         80.0           2.18           2.09
-   OXY         Occidental Petroleum                 Energy      10     7         70.0           2.81           1.94
-  INCY                       Incyte            Health Care      11     9         81.8           1.31           1.90
-  UBER                         Uber            Industrials      11     9         81.8           2.06           1.86
+[2. 핵심 TOP 10 종목군 기준]
+- 기존 엄격 (오늘 > 어제): 총 121회 | 승률 82.6% | 평균 +3.15% | PF 2.74
+- 옵션1: 15% 이상 급락가속 제외: 총 142회 | 승률 76.8% | 평균 +2.54% | PF 2.10
+- 옵션2: 2일 내 한 번이라도 축소: 총 121회 | 승률 82.6% | 평균 +3.15% | PF 2.74
+- 옵션3: 히스토그램 음수(<0)만 확인: 총 147회 | 승률 74.8% | 평균 +2.21% | PF 1.89
