@@ -1,0 +1,15 @@
+﻿Date,Ticker,Name,Sector,Status,Close,Low(손절참고),MA20(매도목표),MA50,Change(%),Disp20,Disp20_Threshold,Oversold_3D,MACD_Hist,MACD_Shrinking,Candle_OK
+2026-12-01,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,관심 (3일 과매도 + MACD 축소),199.72,199.47,238.87,241.17,-3.37,83.61,90.0,True,-5.2169,True,False
+2026-12-01,INTU,Intuit,Information Technology,매수 후보 (전 조건 충족),273.72,266.26,315.19,311.29,1.18,86.84,90.0,True,-6.5651,True,True
+2026-12-01,COIN,Coinbase,Financials,관찰 (3일 과매도 유지),109.59,109.29,121.15,154.55,5.47,90.46,95.0,True,0.4067,False,False
+2026-12-01,ELV,Elevance Health,Health Care,관찰 (3일 과매도 유지),376.65,374.62,411.44,412.52,-3.51,91.54,95.0,True,-4.2044,False,False
+2026-12-01,VEEV,Veeva Systems,Health Care,매수 후보 (전 조건 충족),265.71,262.87,287.94,293.5,0.32,92.28,95.0,True,-2.9725,True,True
+2026-12-01,DVA,DaVita,Health Care,관심 (3일 과매도 + MACD 축소),160.32,159.93,173.06,178.05,-3.02,92.64,95.0,True,-0.8501,True,False
+2026-12-01,WST,West Pharmaceutical Services,Health Care,매수 후보 (전 조건 충족),369.7,362.07,398.18,388.26,-0.29,92.85,95.0,True,-5.7928,True,True
+2026-12-01,MDT,Medtronic,Health Care,관찰 (3일 과매도 유지),93.11,92.82,100.15,94.98,-1.72,92.97,95.0,True,-1.2838,False,False
+2026-12-01,UNH,UnitedHealth Group,Health Care,관심 (3일 과매도 + MACD 축소),350.6,347.1,376.26,385.04,-1.28,93.18,95.0,True,-2.9615,True,False
+2026-12-01,CI,Cigna,Health Care,관심 (3일 과매도 + MACD 축소),267.48,266.33,287.03,286.9,-1.4,93.19,95.0,True,-2.6742,True,False
+2026-12-01,ALB,Albemarle Corporation,Materials,매수 후보 (전 조건 충족),83.15,81.42,88.94,95.94,0.85,93.5,95.0,True,-0.137,True,True
+2026-12-01,FIS,Fidelity National Information Services,Financials,관찰 (3일 과매도 유지),26.71,26.58,28.5,32.64,-3.22,93.73,95.0,True,0.1494,False,False
+2026-12-01,PODD,Insulet Corporation,Health Care,관심 (3일 과매도 + MACD 축소),137.17,136.7,145.21,142.09,-0.45,94.46,95.0,True,-1.0528,True,False
+2026-12-01,MNST,Monster Beverage,Consumer Staples,매수 후보 (전 조건 충족),42.46,42.07,44.76,44.64,0.21,94.85,95.0,True,-0.3416,True,True

@@ -1,0 +1,503 @@
+﻿Date,Ticker,Name,Sector,Status,Close,Low(손절참고),MA20(매도목표),MA50,Change(%),Disp20,Disp20_Threshold,Oversold_3D,MACD_Hist,MACD_Shrinking,Candle_OK
+2026-12-01,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,관심 (3일 과매도 + MACD 축소),199.72,199.47,238.87,241.17,-3.37,83.61,90.0,True,-5.2169,True,False
+2026-12-01,INTU,Intuit,Information Technology,매수 후보 (전 조건 충족),273.72,266.26,315.19,311.29,1.18,86.84,90.0,True,-6.5651,True,True
+2026-12-01,COIN,Coinbase,Financials,관찰 (3일 과매도 유지),109.59,109.29,121.15,154.55,5.47,90.46,95.0,True,0.4067,False,False
+2026-12-01,SKYD,Skydance,Communication Services,,6.57,6.49,7.23,8.1,0.46,90.87,90.0,False,-0.0044,True,True
+2026-12-01,ELV,Elevance Health,Health Care,관찰 (3일 과매도 유지),376.65,374.62,411.44,412.52,-3.51,91.54,95.0,True,-4.2044,False,False
+2026-12-01,EBAY,eBay Inc.,Consumer Discretionary,,109.0,106.61,118.49,115.96,-0.36,91.99,90.0,False,-1.4988,False,True
+2026-12-01,VEEV,Veeva Systems,Health Care,매수 후보 (전 조건 충족),265.71,262.87,287.94,293.5,0.32,92.28,95.0,True,-2.9725,True,True
+2026-12-01,DVA,DaVita,Health Care,관심 (3일 과매도 + MACD 축소),160.32,159.93,173.06,178.05,-3.02,92.64,95.0,True,-0.8501,True,False
+2026-12-01,SNDK,Sandisk,Information Technology,,93.87,85.26,101.19,153.91,4.5,92.77,90.0,False,1.8449,False,True
+2026-12-01,WST,West Pharmaceutical Services,Health Care,매수 후보 (전 조건 충족),369.7,362.07,398.18,388.26,-0.29,92.85,95.0,True,-5.7928,True,True
+2026-12-01,MDT,Medtronic,Health Care,관찰 (3일 과매도 유지),93.11,92.82,100.15,94.98,-1.72,92.97,95.0,True,-1.2838,False,False
+2026-12-01,MSFT,Microsoft,Information Technology,,475.46,471.96,511.35,517.95,-2.41,92.98,90.0,False,-3.7235,False,False
+2026-12-01,WDAY,"Workday, Inc.",Information Technology,,173.2,169.85,186.04,190.79,-2.48,93.1,90.0,False,-1.02,False,True
+2026-12-01,CNC,Centene Corporation,Health Care,,63.83,62.61,68.54,67.18,-4.09,93.12,95.0,False,-0.6106,False,False
+2026-12-01,UNH,UnitedHealth Group,Health Care,관심 (3일 과매도 + MACD 축소),350.6,347.1,376.26,385.04,-1.28,93.18,95.0,True,-2.9615,True,False
+2026-12-01,CI,Cigna,Health Care,관심 (3일 과매도 + MACD 축소),267.48,266.33,287.03,286.9,-1.4,93.19,95.0,True,-2.6742,True,False
+2026-12-01,PM,Philip Morris International,Consumer Staples,,179.74,179.32,192.65,195.51,-1.76,93.3,95.0,False,-1.3906,False,False
+2026-12-01,UHS,Universal Health Services,Health Care,,176.57,175.84,189.22,183.3,-5.21,93.31,95.0,False,-1.2221,False,False
+2026-12-01,NOW,ServiceNow,Information Technology,,90.58,88.21,96.97,122.16,-0.11,93.41,90.0,False,0.8415,False,True
+2026-12-01,ROST,Ross Stores,Consumer Discretionary,,212.78,211.86,227.71,229.93,-1.72,93.44,90.0,False,-1.2968,False,False
+2026-12-01,GDDY,GoDaddy,Information Technology,,101.5,100.6,108.59,105.6,-1.73,93.47,90.0,False,-1.0234,True,False
+2026-12-01,ALB,Albemarle Corporation,Materials,매수 후보 (전 조건 충족),83.15,81.42,88.94,95.94,0.85,93.5,95.0,True,-0.137,True,True
+2026-12-01,ACN,Accenture,Information Technology,,227.66,226.02,243.43,226.59,-4.49,93.52,90.0,False,-2.3689,False,False
+2026-12-01,FSLR,First Solar,Information Technology,,155.66,148.38,166.17,172.91,5.2,93.67,90.0,False,-0.7334,True,True
+2026-12-01,FIS,Fidelity National Information Services,Financials,관찰 (3일 과매도 유지),26.71,26.58,28.5,32.64,-3.22,93.73,95.0,True,0.1494,False,False
+2026-12-01,LEN,Lennar,Consumer Discretionary,,80.26,80.12,85.12,82.21,-2.46,94.3,90.0,False,-0.4655,False,False
+2026-12-01,ORCL,Oracle Corporation,Information Technology,,109.23,107.8,115.67,127.58,-1.1,94.43,90.0,False,-0.1698,True,False
+2026-12-01,PODD,Insulet Corporation,Health Care,관심 (3일 과매도 + MACD 축소),137.17,136.7,145.21,142.09,-0.45,94.46,95.0,True,-1.0528,True,False
+2026-12-01,SYF,Synchrony Financial,Financials,,67.06,66.96,70.85,72.12,-1.67,94.65,95.0,False,-0.2912,False,False
+2026-12-01,CPRT,Copart,Industrials,,30.23,29.96,31.92,29.56,-5.38,94.72,95.0,False,-0.1734,False,False
+2026-12-01,FISV,Fiserv,Financials,,57.53,57.38,60.69,52.51,-1.81,94.8,95.0,False,-0.7219,False,False
+2026-12-01,MNST,Monster Beverage,Consumer Staples,매수 후보 (전 조건 충족),42.46,42.07,44.76,44.64,0.21,94.85,95.0,True,-0.3416,True,True
+2026-12-01,HCA,HCA Healthcare,Health Care,,466.23,466.01,491.35,466.7,-4.98,94.89,95.0,False,-3.2392,False,False
+2026-12-01,HAS,Hasbro,Consumer Discretionary,,110.7,110.44,116.61,106.39,-1.21,94.93,90.0,False,-1.7263,True,False
+2026-12-01,CRM,Salesforce,Information Technology,,194.49,190.32,204.65,223.27,0.48,95.03,90.0,False,0.0675,False,False
+2026-12-01,FCX,Freeport-McMoRan,Materials,,52.42,51.4,55.15,63.78,3.37,95.04,95.0,False,0.0953,False,True
+2026-12-01,ADBE,Adobe Inc.,Information Technology,,223.14,221.4,234.7,240.7,-1.45,95.07,90.0,False,-0.5066,False,True
+2026-12-01,COO,Cooper Companies (The),Health Care,,58.7,58.58,61.73,59.17,-3.49,95.09,95.0,False,-0.297,False,False
+2026-12-01,NVDA,Nvidia,Information Technology,,156.67,155.57,164.45,199.47,2.7,95.27,90.0,False,1.3448,False,False
+2026-12-01,LVS,Las Vegas Sands,Consumer Discretionary,,37.86,37.32,39.72,38.09,-2.35,95.31,90.0,False,-0.1564,False,True
+2026-12-01,ISRG,Intuitive Surgical,Health Care,,416.49,415.11,436.83,428.26,-2.88,95.34,95.0,False,-2.2314,False,False
+2026-12-01,BF-B,Brown–Forman,Consumer Staples,,28.63,27.99,29.98,28.45,1.13,95.49,95.0,False,-0.3075,False,True
+2026-12-01,EFX,Equifax,Industrials,,175.99,175.76,184.26,168.82,-1.45,95.51,95.0,False,-1.5379,False,False
+2026-12-01,COF,Capital One,Financials,,182.54,182.48,190.68,195.7,-0.72,95.73,95.0,False,-0.4649,True,False
+2026-12-01,IT,Gartner,Information Technology,,179.21,178.28,187.13,196.38,-2.58,95.77,90.0,False,-0.2525,True,False
+2026-12-01,ZTS,Zoetis,Health Care,,79.04,78.35,82.4,77.92,-2.84,95.92,95.0,False,-0.5743,False,False
+2026-12-01,HBAN,Huntington Bancshares,Financials,,14.7,14.66,15.3,15.4,-1.34,96.09,95.0,False,-0.0468,True,False
+2026-12-01,GL,Globe Life,Financials,,151.5,151.29,157.56,161.87,-2.05,96.15,95.0,False,-0.1643,False,False
+2026-12-01,BR,Broadridge Financial Solutions,Industrials,,180.66,180.09,187.87,177.07,-2.19,96.16,95.0,False,-1.3492,False,False
+2026-12-01,GIS,General Mills,Consumer Staples,,33.6,33.15,34.94,33.73,-2.3,96.16,95.0,False,-0.1057,False,False
+2026-12-01,KDP,Keurig Dr Pepper,Consumer Staples,,34.4,34.18,35.75,34.06,0.85,96.22,95.0,False,-0.2843,False,True
+2026-12-01,CVS,CVS Health,Health Care,,81.0,80.41,84.18,86.94,-1.88,96.22,95.0,False,-0.2075,True,False
+2026-12-01,LYB,LyondellBasell,Materials,,56.97,56.61,59.19,60.38,-0.71,96.25,95.0,False,-0.2624,True,False
+2026-12-01,DECK,Deckers Brands,Consumer Discretionary,,81.66,81.62,84.82,83.08,-2.11,96.27,90.0,False,-0.1439,False,False
+2026-12-01,NKE,"Nike, Inc.",Consumer Discretionary,,35.36,35.18,36.73,36.25,-1.39,96.28,90.0,False,-0.0896,True,False
+2026-12-01,FITB,Fifth Third Bancorp,Financials,,50.66,50.5,52.61,52.04,-1.36,96.29,95.0,False,-0.2211,False,False
+2026-12-01,DOW,Dow Inc.,Materials,,29.61,29.29,30.72,30.06,-1.0,96.38,95.0,False,-0.2148,True,False
+2026-12-01,VRTX,Vertex Pharmaceuticals,Health Care,,519.73,513.78,538.96,525.84,0.39,96.43,95.0,False,-2.693,False,False
+2026-12-01,KR,Kroger,Consumer Staples,,66.31,65.63,68.65,64.6,-1.12,96.59,95.0,False,-0.5409,False,False
+2026-12-01,CAH,Cardinal Health,Health Care,,265.27,263.0,274.61,253.6,-5.53,96.6,95.0,False,-1.649,False,False
+2026-12-01,ADSK,Autodesk,Information Technology,,247.66,238.33,256.06,241.6,2.53,96.72,90.0,False,-2.2251,True,False
+2026-12-01,NEM,Newmont,Materials,,106.07,105.04,109.61,113.05,0.48,96.77,95.0,False,-0.0869,True,True
+2026-12-01,IQV,IQVIA,Health Care,,252.39,244.8,260.79,264.92,-0.9,96.78,95.0,False,-1.0246,True,True
+2026-12-01,ACGL,Arch Capital Group,Financials,,105.62,105.2,109.05,102.59,-3.2,96.86,95.0,False,-0.6164,False,False
+2026-12-01,JNJ,Johnson & Johnson,Health Care,,265.81,265.71,274.37,266.68,-1.9,96.88,95.0,False,-1.293,False,False
+2026-12-01,MCO,Moody's Corporation,Financials,,479.67,479.12,495.14,479.7,-0.62,96.88,95.0,False,-2.2964,True,False
+2026-12-01,MS,Morgan Stanley,Financials,,174.82,173.83,180.34,184.36,1.56,96.94,95.0,False,-0.686,True,True
+2026-12-01,SOLV,Solventum,Health Care,,84.78,84.49,87.45,86.91,-1.48,96.95,95.0,False,-0.2093,False,False
+2026-12-01,NWSA,News Corp (Class A),Communication Services,,25.75,25.69,26.55,28.26,-0.35,96.97,90.0,False,0.0438,False,False
+2026-12-01,BKNG,Booking Holdings,Consumer Discretionary,,150.78,147.0,155.47,157.25,0.59,96.98,90.0,False,-0.1467,True,True
+2026-12-01,AMD,Advanced Micro Devices,Information Technology,,463.7,434.68,478.12,540.26,8.4,96.98,90.0,False,-3.8937,True,True
+2026-12-01,DAL,Delta Air Lines,Industrials,,83.23,81.45,85.79,82.82,-0.72,97.01,95.0,False,-0.4455,True,True
+2026-12-01,LULU,Lululemon Athletica,Consumer Discretionary,,103.89,100.01,107.08,102.29,2.8,97.02,90.0,False,-0.6294,False,False
+2026-12-01,PNC,PNC Financial Services,Financials,,218.17,217.07,224.8,222.86,-0.85,97.05,95.0,False,-0.7104,True,False
+2026-12-01,NWS,News Corp (Class B),Communication Services,,28.53,28.38,29.38,31.14,0.35,97.12,90.0,False,0.0395,False,True
+2026-12-01,SBAC,SBA Communications,Real Estate,,176.3,172.82,181.48,177.22,-1.03,97.15,95.0,False,-0.6802,True,True
+2026-12-01,KEY,KeyCorp,Financials,,19.93,19.87,20.52,20.36,-1.02,97.15,95.0,False,-0.066,True,False
+2026-12-01,NVR,"NVR, Inc.",Consumer Discretionary,,5740.34,5731.86,5907.65,5968.08,-2.02,97.17,90.0,False,11.8432,False,False
+2026-12-01,TWLO,Twilio,Information Technology,,191.81,186.5,197.25,241.18,2.31,97.24,90.0,False,1.3825,False,True
+2026-12-01,CCI,Crown Castle,Real Estate,,84.02,82.43,86.39,80.56,-1.23,97.26,95.0,False,-0.6738,True,True
+2026-12-01,TFC,Truist Financial,Financials,,47.19,47.0,48.5,47.45,-1.38,97.29,95.0,False,-0.1524,False,False
+2026-12-01,VTRS,Viatris,Health Care,,19.43,19.4,19.97,18.72,-4.0,97.3,95.0,False,-0.1332,False,False
+2026-12-01,RF,Regions Financial Corporation,Financials,,27.06,26.85,27.81,27.51,-1.38,97.3,95.0,False,-0.0684,False,False
+2026-12-01,CFG,Citizens Financial Group,Financials,,61.36,61.1,63.06,63.52,-1.18,97.3,95.0,False,-0.0883,True,False
+2026-12-01,ABT,Abbott Laboratories,Health Care,,104.85,104.62,107.69,104.09,-1.3,97.36,95.0,False,-0.2953,False,False
+2026-12-01,ALGN,Align Technology,Health Care,,160.0,159.64,164.32,154.22,-1.05,97.37,95.0,False,-0.9089,False,False
+2026-12-01,UBER,Uber,Industrials,,65.96,64.64,67.74,68.29,0.18,97.38,95.0,False,-0.1479,True,True
+2026-12-01,DLR,Digital Realty,Real Estate,,169.93,164.9,174.5,176.45,3.57,97.38,95.0,False,-0.9108,True,True
+2026-12-01,PGR,Progressive Corporation,Financials,,226.57,225.26,232.64,223.57,-2.2,97.39,95.0,False,-0.8705,False,False
+2026-12-01,UAL,United Airlines Holdings,Industrials,,107.18,104.08,110.02,107.69,0.37,97.42,95.0,False,-0.4182,True,True
+2026-12-01,BG,Bunge Global,Consumer Staples,,92.17,90.52,94.62,100.36,3.06,97.42,95.0,False,-0.1006,True,True
+2026-12-01,AMT,American Tower,Real Estate,,182.17,180.01,186.92,180.3,-1.3,97.46,95.0,False,-0.8942,False,True
+2026-12-01,IRM,Iron Mountain,Real Estate,,106.74,104.19,109.53,111.98,1.53,97.46,95.0,False,-0.4511,True,True
+2026-12-01,J,Jacobs Solutions,Industrials,,150.15,144.27,154.06,147.03,3.8,97.46,95.0,False,-1.574,True,True
+2026-12-01,MTB,M&T Bank,Financials,,209.81,208.45,215.25,216.59,-1.18,97.47,95.0,False,-0.2034,False,False
+2026-12-01,EXPE,Expedia Group,Consumer Discretionary,,248.66,244.38,254.96,267.23,-0.02,97.53,90.0,False,0.4549,False,True
+2026-12-01,TMO,Thermo Fisher Scientific,Health Care,,676.96,676.44,693.98,683.4,-1.59,97.55,95.0,False,-2.9669,False,False
+2026-12-01,KO,Coca-Cola Company (The),Consumer Staples,,93.98,93.82,96.34,92.29,-1.5,97.55,95.0,False,-0.5261,False,False
+2026-12-01,MCK,McKesson,Health Care,,1044.68,1040.67,1069.96,994.72,-2.88,97.64,95.0,False,-7.1208,False,False
+2026-12-01,IP,International Paper,Materials,,32.24,32.09,33.0,33.09,-3.47,97.7,95.0,False,0.0478,False,False
+2026-12-01,HSIC,Henry Schein,Health Care,,84.2,83.92,86.13,85.55,-1.96,97.75,95.0,False,-0.0066,False,False
+2026-12-01,TROW,T. Rowe Price,Financials,,104.77,104.42,107.18,105.08,-0.46,97.76,95.0,False,-0.3802,True,False
+2026-12-01,ABBV,AbbVie,Health Care,,284.83,283.37,291.31,281.87,-2.15,97.78,95.0,False,-1.1552,False,False
+2026-12-01,LII,Lennox International,Industrials,,337.46,333.52,345.07,354.22,-3.33,97.79,95.0,False,0.9088,False,False
+2026-12-01,JPM,JPMorgan Chase,Financials,,324.11,322.95,331.07,333.36,0.56,97.9,95.0,False,-0.8109,True,True
+2026-12-01,WFC,Wells Fargo,Financials,,81.49,81.45,83.2,82.34,0.12,97.94,95.0,False,-0.2115,True,False
+2026-12-01,DHR,Danaher Corporation,Health Care,,224.79,224.56,229.51,226.81,-1.83,97.94,95.0,False,-0.7038,False,False
+2026-12-01,GS,Goldman Sachs,Financials,,849.02,833.0,866.79,887.78,2.23,97.95,95.0,False,-2.9352,True,True
+2026-12-01,REG,Regency Centers,Real Estate,,73.8,72.99,75.32,73.82,-0.09,97.99,95.0,False,-0.2259,False,True
+2026-12-01,INCY,Incyte,Health Care,,117.62,117.51,119.86,118.05,-2.53,98.13,95.0,False,-0.0182,False,False
+2026-12-01,USB,U.S. Bancorp,Financials,,58.18,58.08,59.27,58.68,-0.85,98.16,95.0,False,-0.1016,True,False
+2026-12-01,ROL,"Rollins, Inc.",Industrials,,37.43,37.11,38.13,34.63,-0.16,98.17,95.0,False,-0.2583,False,True
+2026-12-01,HUM,Humana,Health Care,,410.64,406.69,418.23,410.79,-0.59,98.19,95.0,False,-1.8074,True,False
+2026-12-01,AZO,AutoZone,Consumer Discretionary,,3220.99,3212.76,3279.57,3110.33,-1.39,98.21,90.0,False,-11.5447,False,False
+2026-12-01,ADI,Analog Devices,Information Technology,,369.19,356.03,375.9,393.33,5.22,98.22,90.0,False,-2.5669,True,True
+2026-12-01,SJM,J.M. Smucker Company (The),Consumer Staples,,129.06,127.12,131.37,125.94,-1.07,98.25,95.0,False,-0.7861,False,True
+2026-12-01,PHM,PulteGroup,Consumer Discretionary,,127.15,127.09,129.38,122.02,-2.46,98.28,90.0,False,-0.1357,False,False
+2026-12-01,SYK,Stryker Corporation,Health Care,,315.59,313.76,321.06,300.97,-3.43,98.3,95.0,False,-0.3517,False,False
+2026-12-01,FICO,Fair Isaac,Information Technology,,695.31,689.7,706.96,729.0,-1.68,98.35,90.0,False,3.7197,False,False
+2026-12-01,KIM,Kimco Realty,Real Estate,,25.18,24.97,25.59,23.93,-1.49,98.38,95.0,False,-0.1126,False,False
+2026-12-01,PFE,Pfizer,Health Care,,28.27,28.21,28.73,28.62,-1.12,98.41,95.0,False,-0.0422,True,False
+2026-12-01,PSA,Public Storage,Real Estate,,328.57,326.51,333.85,311.02,-1.37,98.42,95.0,False,-1.441,False,False
+2026-12-01,MTD,Mettler Toledo,Health Care,,1686.39,1676.85,1713.47,1639.62,-1.0,98.42,95.0,False,-11.1011,True,False
+2026-12-01,BAC,Bank of America,Financials,,48.7,48.62,49.48,51.51,0.12,98.42,95.0,False,0.1099,False,False
+2026-12-01,L,Loews Corporation,Financials,,108.94,108.85,110.56,109.19,-1.16,98.53,95.0,False,-0.1865,False,False
+2026-12-01,HRL,Hormel Foods,Consumer Staples,,22.2,21.93,22.53,21.05,-0.31,98.54,95.0,False,-0.114,False,True
+2026-12-01,SMCI,Supermicro,Information Technology,,25.63,24.28,26.01,33.27,7.78,98.54,90.0,False,0.3125,False,True
+2026-12-01,LLY,Lilly (Eli),Health Care,,1376.94,1372.74,1397.05,1294.66,-1.25,98.56,95.0,False,-9.2144,False,False
+2026-12-01,VTR,Ventas,Real Estate,,87.1,85.93,88.32,86.07,-0.53,98.62,95.0,False,-0.197,False,True
+2026-12-01,MRK,Merck & Co.,Health Care,,141.1,141.01,143.07,144.57,-0.75,98.62,95.0,False,-0.0215,True,False
+2026-12-01,TYL,Tyler Technologies,Information Technology,,411.04,402.69,416.7,377.38,-1.0,98.64,90.0,False,-2.6434,False,True
+2026-12-01,PFG,Principal Financial Group,Financials,,109.9,109.74,111.41,111.01,-0.08,98.65,95.0,False,-0.1416,True,False
+2026-12-01,CEG,Constellation Energy,Utilities,,253.43,241.0,256.87,263.89,5.73,98.66,95.0,False,-1.6091,True,True
+2026-12-01,ECHO,EchoStar,Communication Services,,93.57,90.72,94.84,93.08,1.81,98.66,90.0,False,-0.6441,True,True
+2026-12-01,CL,Colgate-Palmolive,Consumer Staples,,97.12,96.65,98.43,93.24,-1.6,98.67,95.0,False,-0.399,False,False
+2026-12-01,TJX,TJX Companies,Consumer Discretionary,,136.33,136.19,138.15,138.37,-1.74,98.68,90.0,False,0.2262,False,False
+2026-12-01,DASH,DoorDash,Consumer Discretionary,,169.16,163.25,171.37,180.4,0.62,98.71,90.0,False,0.7986,False,True
+2026-12-01,IBKR,Interactive Brokers,Financials,,76.0,75.41,76.96,81.83,-3.68,98.75,95.0,False,0.3757,False,False
+2026-12-01,RMD,ResMed,Health Care,,235.12,234.21,238.07,235.12,-1.71,98.76,95.0,False,-0.3164,False,False
+2026-12-01,PNW,Pinnacle West Capital,Utilities,,103.05,101.77,104.34,101.02,-0.15,98.76,95.0,False,-0.4242,True,True
+2026-12-01,ADM,Archer Daniels Midland,Consumer Staples,,67.86,67.47,68.68,75.34,1.28,98.8,95.0,False,0.2466,False,True
+2026-12-01,KHC,Kraft Heinz,Consumer Staples,,24.81,24.63,25.11,24.06,-2.13,98.81,95.0,False,-0.014,False,False
+2026-12-01,RVTY,Revvity,Health Care,,152.0,151.94,153.83,154.04,-1.21,98.81,95.0,False,-0.2937,True,False
+2026-12-01,WELL,Welltower,Real Estate,,241.99,240.35,244.88,236.26,-1.37,98.82,95.0,False,-0.5021,False,False
+2026-12-01,MO,Altria,Consumer Staples,,75.64,75.41,76.54,73.7,-1.03,98.83,95.0,False,-0.2901,False,False
+2026-12-01,APTV,Aptiv,Consumer Discretionary,,38.31,37.5,38.77,41.96,1.59,98.83,90.0,False,0.1626,False,True
+2026-12-01,BAX,Baxter International,Health Care,,25.82,25.41,26.12,25.04,-3.11,98.87,95.0,False,-0.002,False,False
+2026-12-01,ALL,Allstate,Financials,,261.72,261.5,264.65,248.42,-1.59,98.89,95.0,False,-0.9238,False,False
+2026-12-01,PAYX,Paychex,Industrials,,114.31,113.69,115.58,110.0,-0.86,98.9,95.0,False,-0.1611,False,False
+2026-12-01,VRSK,Verisk Analytics,Industrials,,201.6,200.84,203.8,189.77,-0.82,98.92,95.0,False,-1.1157,False,True
+2026-12-01,VICI,Vici Properties,Real Estate,,24.48,24.22,24.75,23.93,-0.45,98.92,95.0,False,-0.0409,False,True
+2026-12-01,HOOD,Robinhood Markets,Financials,,73.83,72.0,74.6,93.02,6.52,98.97,95.0,False,0.8901,False,True
+2026-12-01,LRCX,Lam Research,Information Technology,,207.14,198.79,209.3,257.57,4.57,98.97,90.0,False,1.7718,False,True
+2026-12-01,XOM,ExxonMobil,Energy,,162.11,161.98,163.76,167.99,0.38,98.99,95.0,False,-0.2702,True,False
+2026-12-01,DG,Dollar General,Consumer Staples,,134.43,134.31,135.75,130.42,-2.57,99.03,95.0,False,-0.1296,False,False
+2026-12-01,CPT,Camden Property Trust,Real Estate,,98.04,97.03,99.0,98.72,0.08,99.03,95.0,False,0.0004,False,True
+2026-12-01,NTRS,Northern Trust,Financials,,170.47,169.19,172.15,170.57,0.84,99.03,95.0,False,-0.324,True,True
+2026-12-01,MCD,McDonald's,Consumer Discretionary,,271.82,270.82,274.45,253.91,-1.69,99.04,90.0,False,-0.8933,False,False
+2026-12-01,AXP,American Express,Financials,,314.51,314.17,317.57,313.59,-0.42,99.04,95.0,False,-0.299,True,False
+2026-12-01,SW,Smurfit Westrock,Materials,,41.59,41.54,41.99,42.15,-3.82,99.04,95.0,False,0.1824,False,False
+2026-12-01,BLK,BlackRock,Financials,,1166.45,1166.05,1177.65,1131.5,0.23,99.05,95.0,False,-4.8854,True,False
+2026-12-01,RSG,Republic Services,Industrials,,247.19,247.04,249.56,234.06,-1.8,99.05,95.0,False,-1.053,False,False
+2026-12-01,KMB,Kimberly-Clark,Consumer Staples,,107.44,106.55,108.44,104.63,-0.33,99.07,95.0,False,-0.3178,False,True
+2026-12-01,TPL,Texas Pacific Land Corporation,Energy,,274.97,269.7,277.38,316.07,3.02,99.13,95.0,False,1.2717,False,True
+2026-12-01,NFLX,Netflix,Communication Services,,61.02,60.79,61.54,65.5,-0.91,99.16,90.0,False,0.3965,False,False
+2026-12-01,ED,Consolidated Edison,Utilities,,117.95,117.29,118.95,112.3,-0.96,99.16,95.0,False,-0.487,False,False
+2026-12-01,AVY,Avery Dennison,Materials,,186.03,185.97,187.58,179.78,-1.79,99.17,95.0,False,-0.2949,False,False
+2026-12-01,SNPS,Synopsys,Information Technology,,435.92,427.0,439.59,453.14,2.0,99.17,90.0,False,-1.1552,True,True
+2026-12-01,AFL,Aflac,Financials,,124.61,124.44,125.64,120.23,-1.32,99.18,95.0,False,-0.3575,False,False
+2026-12-01,MAA,Mid-America Apartment Communities,Real Estate,,116.24,115.02,117.16,116.77,0.21,99.21,95.0,False,0.0462,False,True
+2026-12-01,EQIX,Equinix,Real Estate,,1009.92,981.47,1017.98,1009.58,2.71,99.21,95.0,False,-4.1025,True,True
+2026-12-01,COR,Cencora,Health Care,,344.33,342.46,347.04,332.72,-1.3,99.22,95.0,False,-0.8012,False,False
+2026-12-01,XYZ,"Block, Inc.",Financials,,79.51,77.1,80.14,77.8,3.21,99.22,95.0,False,-0.2862,True,True
+2026-12-01,BRK-B,Berkshire Hathaway,Financials,,573.72,573.72,578.14,544.56,-0.07,99.24,95.0,False,-2.8646,False,False
+2026-12-01,HIG,Hartford (The),Financials,,135.21,134.94,136.25,132.39,-0.95,99.24,95.0,False,-0.133,False,False
+2026-12-01,ERIE,Erie Indemnity,Financials,,272.45,271.67,274.44,250.74,-1.77,99.27,95.0,False,-1.0911,False,False
+2026-12-01,DHI,D. R. Horton,Consumer Discretionary,,148.16,148.04,149.24,143.44,-2.35,99.28,90.0,False,0.1994,False,False
+2026-12-01,AMAT,Applied Materials,Information Technology,,345.56,332.36,348.04,412.98,4.2,99.29,90.0,False,2.2285,False,True
+2026-12-01,EXR,Extra Space Storage,Real Estate,,157.42,156.24,158.53,146.18,-1.46,99.3,95.0,False,-0.6031,False,False
+2026-12-01,PEP,PepsiCo,Consumer Staples,,141.28,140.11,142.28,135.23,-0.64,99.3,95.0,False,-0.41,False,True
+2026-12-01,LDOS,Leidos,Industrials,,129.74,128.99,130.66,128.35,-0.78,99.3,95.0,False,-0.0689,True,False
+2026-12-01,RJF,Raymond James Financial,Financials,,162.87,162.21,163.98,160.52,-0.35,99.32,95.0,False,-0.1159,True,False
+2026-12-01,BXP,"BXP, Inc.",Real Estate,,63.14,62.26,63.56,61.83,0.33,99.33,95.0,False,-0.0672,True,False
+2026-12-01,VLTO,Veralto,Industrials,,117.28,116.89,118.02,107.11,-1.52,99.37,95.0,False,-0.6474,False,False
+2026-12-01,WRB,W. R. Berkley Corporation,Financials,,76.85,76.69,77.33,73.82,-1.16,99.38,95.0,False,-0.1871,False,False
+2026-12-01,MPC,Marathon Petroleum,Energy,,379.86,376.38,382.24,415.61,2.21,99.38,95.0,False,-0.2943,True,False
+2026-12-01,ILMN,"Illumina, Inc.",Health Care,,208.35,207.99,209.62,245.35,-2.18,99.39,95.0,False,1.8954,False,False
+2026-12-01,STT,State Street Corporation,Financials,,165.79,164.66,166.76,170.47,1.2,99.42,95.0,False,0.081,False,True
+2026-12-01,AJG,Arthur J. Gallagher & Co.,Financials,,281.61,281.01,283.23,260.1,-2.97,99.43,95.0,False,-0.8242,False,False
+2026-12-01,DE,Deere & Company,Industrials,,653.14,648.76,656.83,659.03,-0.88,99.44,95.0,False,0.1408,False,False
+2026-12-01,SNA,Snap-on,Industrials,,359.86,355.69,361.88,361.41,0.33,99.44,95.0,False,0.0604,False,True
+2026-12-01,PPL,PPL Corporation,Utilities,,35.2,34.98,35.39,34.58,0.2,99.46,95.0,False,-0.0654,True,True
+2026-12-01,CHD,Church & Dwight,Consumer Staples,,110.93,109.73,111.51,104.84,-0.44,99.48,95.0,False,-0.4799,False,True
+2026-12-01,WMT,Walmart,Consumer Staples,,127.35,126.77,128.0,119.42,-2.06,99.49,95.0,False,-0.3622,False,False
+2026-12-01,CINF,Cincinnati Financial,Financials,,188.03,187.5,188.97,176.9,-0.98,99.5,95.0,False,-0.6653,False,False
+2026-12-01,CASY,Casey's,Consumer Staples,,691.55,683.53,694.99,667.23,0.65,99.5,95.0,False,-1.7755,False,True
+2026-12-01,AIG,American International Group,Financials,,80.81,80.6,81.21,79.29,-1.38,99.5,95.0,False,-0.1158,False,False
+2026-12-01,BDX,Becton Dickinson,Health Care,,213.43,213.23,214.43,198.69,-1.55,99.53,95.0,False,-0.8901,False,False
+2026-12-01,FDS,FactSet,Financials,,322.78,319.21,324.2,306.05,0.45,99.56,95.0,False,-1.2968,True,True
+2026-12-01,ATO,Atmos Energy,Utilities,,171.6,170.49,172.32,166.44,0.18,99.58,95.0,False,-0.3721,True,True
+2026-12-01,EXC,Exelon,Utilities,,45.77,45.35,45.96,43.91,-0.35,99.59,95.0,False,-0.1186,False,True
+2026-12-01,AMP,Ameriprise Financial,Financials,,504.79,502.66,506.72,498.8,0.08,99.62,95.0,False,0.0271,False,False
+2026-12-01,CDNS,Cadence Design Systems,Information Technology,,312.13,306.38,313.28,324.83,1.7,99.63,90.0,False,-0.1122,True,True
+2026-12-01,SPGI,S&P Global,Financials,,460.46,459.59,461.9,436.51,-0.34,99.69,95.0,False,-1.4557,True,False
+2026-12-01,MDLZ,Mondelez International,Consumer Staples,,66.51,66.15,66.71,63.59,-0.67,99.7,95.0,False,-0.1579,False,True
+2026-12-01,GWW,W. W. Grainger,Industrials,,1439.66,1424.76,1443.43,1360.98,0.5,99.74,95.0,False,-6.8627,True,True
+2026-12-01,VMRK,Vivmark Residential,Real Estate,,64.21,63.83,64.38,62.42,-1.41,99.74,95.0,False,-0.0009,False,False
+2026-12-01,PKG,Packaging Corporation of America,Materials,,247.44,246.97,248.07,242.23,-1.84,99.75,95.0,False,-0.0534,True,False
+2026-12-01,FE,FirstEnergy,Utilities,,46.88,46.44,46.99,45.55,-0.19,99.77,95.0,False,-0.0878,False,True
+2026-12-01,ULTA,Ulta Beauty,Consumer Discretionary,,644.64,642.9,646.11,608.17,-0.79,99.77,90.0,False,-2.819,True,False
+2026-12-01,TXT,Textron,Industrials,,83.32,82.39,83.47,79.82,0.23,99.82,95.0,False,-0.2289,True,True
+2026-12-01,CTAS,Cintas,Industrials,,224.15,223.5,224.49,213.98,-0.73,99.85,95.0,False,-0.4823,False,False
+2026-12-01,FRT,Federal Realty Investment Trust,Real Estate,,112.59,111.88,112.74,109.65,-0.12,99.87,95.0,False,-0.0487,False,True
+2026-12-01,ZBH,Zimmer Biomet,Health Care,,105.37,104.67,105.47,97.95,-3.06,99.9,95.0,False,0.0278,False,False
+2026-12-01,NI,NiSource,Utilities,,44.97,44.68,45.01,42.73,-0.11,99.9,95.0,False,-0.1505,False,True
+2026-12-01,STE,Steris,Health Care,,255.17,254.52,255.42,232.91,-1.09,99.9,95.0,False,-1.264,False,False
+2026-12-01,FAST,Fastenal,Industrials,,53.49,52.62,53.54,51.97,1.19,99.91,95.0,False,-0.1809,True,True
+2026-12-01,OXY,Occidental Petroleum,Energy,,55.86,55.81,55.9,58.48,1.32,99.92,95.0,False,0.0416,False,False
+2026-12-01,BMY,Bristol Myers Squibb,Health Care,,61.67,61.44,61.71,61.12,-0.77,99.94,95.0,False,0.039,False,False
+2026-12-01,LNT,Alliant Energy,Utilities,,72.7,71.96,72.74,68.91,0.17,99.94,95.0,False,-0.2049,True,True
+2026-12-01,UDR,"UDR, Inc.",Real Estate,,36.24,35.67,36.25,34.98,0.03,99.97,95.0,False,-0.0322,False,False
+2026-12-01,EW,Edwards Lifesciences,Health Care,,104.11,103.98,104.05,94.36,-0.79,100.05,95.0,False,-0.5629,False,False
+2026-12-01,O,Realty Income,Real Estate,,58.78,58.67,58.75,56.47,-1.41,100.05,95.0,False,0.0194,False,False
+2026-12-01,GPN,Global Payments,Financials,,93.53,93.33,93.47,87.84,-1.42,100.06,95.0,False,0.1278,False,False
+2026-12-01,TRV,Travelers Companies (The),Financials,,400.06,398.79,399.7,386.65,-0.89,100.09,95.0,False,-0.3208,False,False
+2026-12-01,C,Citigroup,Financials,,119.09,118.72,118.96,123.12,1.68,100.11,95.0,False,0.1469,False,True
+2026-12-01,ESS,Essex Property Trust,Real Estate,,273.67,271.41,273.37,271.63,-1.58,100.11,95.0,False,0.4989,False,False
+2026-12-01,ORLY,O'Reilly Automotive,Consumer Discretionary,,92.65,92.49,92.52,89.48,-2.06,100.14,90.0,False,0.0399,False,False
+2026-12-01,GM,General Motors,Consumer Discretionary,,85.62,82.97,85.46,83.04,1.41,100.18,90.0,False,-0.0345,True,False
+2026-12-01,ETR,Entergy,Utilities,,109.03,108.0,108.83,105.45,1.05,100.18,95.0,False,-0.2474,True,True
+2026-12-01,CPAY,Corpay,Financials,,449.04,446.68,448.04,419.17,-0.9,100.22,95.0,False,-1.2726,False,False
+2026-12-01,AOS,A. O. Smith,Industrials,,65.13,65.08,64.99,61.21,-0.97,100.22,95.0,False,-0.0592,False,False
+2026-12-01,DTE,DTE Energy,Utilities,,137.76,137.0,137.43,131.65,0.23,100.24,95.0,False,-0.3079,True,True
+2026-12-01,CB,Chubb Limited,Financials,,373.67,372.52,372.7,356.68,-0.95,100.26,95.0,False,-0.5531,False,False
+2026-12-01,PTC,PTC Inc.,Information Technology,,196.35,196.18,195.8,185.05,-0.09,100.28,90.0,False,-0.9263,True,False
+2026-12-01,AAPL,Apple Inc.,Information Technology,,351.19,348.45,350.17,343.89,-0.79,100.29,90.0,False,-0.1729,False,True
+2026-12-01,SLB,Schlumberger,Energy,,49.58,49.3,49.43,50.13,0.32,100.3,95.0,False,0.0831,False,False
+2026-12-01,ALLE,Allegion,Industrials,,189.95,189.58,189.36,172.64,-0.62,100.31,95.0,False,-0.9468,False,False
+2026-12-01,WYNN,Wynn Resorts,Consumer Discretionary,,83.83,83.52,83.56,79.18,-3.83,100.32,90.0,False,0.2643,False,False
+2026-12-01,JKHY,Jack Henry & Associates,Financials,,175.96,175.6,175.4,161.48,-1.05,100.32,95.0,False,-0.3689,False,False
+2026-12-01,EG,Everest Group,Financials,,424.75,423.92,423.34,398.27,-1.4,100.33,95.0,False,-0.9336,False,False
+2026-12-01,VLO,Valero Energy,Energy,,351.43,346.07,350.22,387.21,3.47,100.34,95.0,False,0.6971,False,True
+2026-12-01,TECH,Bio-Techne,Health Care,,72.99,72.83,72.74,72.58,0.15,100.35,95.0,False,0.0098,False,True
+2026-12-01,CARR,Carrier Global,Industrials,,53.37,52.34,53.19,54.47,-2.07,100.35,95.0,False,0.279,False,True
+2026-12-01,WM,Waste Management,Industrials,,242.16,241.9,241.29,227.65,-1.2,100.36,95.0,False,-0.5166,False,False
+2026-12-01,PRU,Prudential Financial,Financials,,120.83,120.79,120.4,116.5,-0.44,100.36,95.0,False,-0.0641,True,False
+2026-12-01,MSCI,MSCI,Financials,,645.36,634.77,642.87,600.79,1.13,100.39,95.0,False,-2.8692,True,True
+2026-12-01,WEC,WEC Energy Group,Utilities,,117.46,116.69,117.01,110.08,-0.36,100.39,95.0,False,-0.3098,False,True
+2026-12-01,SWK,Stanley Black & Decker,Industrials,,111.54,108.65,111.1,100.11,2.06,100.4,95.0,False,-0.7309,True,True
+2026-12-01,PSX,Phillips 66,Energy,,250.83,248.23,249.75,263.89,2.0,100.43,95.0,False,0.1349,False,True
+2026-12-01,MET,MetLife,Financials,,100.92,100.53,100.49,98.99,0.06,100.43,95.0,False,-0.0353,True,False
+2026-12-01,AIZ,Assurant,Financials,,319.43,318.61,318.06,292.76,-1.42,100.43,95.0,False,-1.0225,False,False
+2026-12-01,HSY,Hershey Company (The),Consumer Staples,,175.68,173.76,174.91,168.23,-1.34,100.44,95.0,False,0.1953,False,True
+2026-12-01,AEP,American Electric Power,Utilities,,127.97,126.54,127.38,124.86,0.75,100.46,95.0,False,-0.1368,True,True
+2026-12-01,IFF,International Flavors & Fragrances,Materials,,83.69,83.29,83.31,86.21,-1.15,100.46,95.0,False,0.4605,False,False
+2026-12-01,ITW,Illinois Tool Works,Industrials,,285.71,281.29,284.4,276.21,0.27,100.46,95.0,False,-0.2589,True,True
+2026-12-01,BRO,Brown & Brown,Financials,,73.75,73.66,73.4,68.48,-3.86,100.48,95.0,False,0.1253,False,False
+2026-12-01,PLD,Prologis,Real Estate,,128.1,125.98,127.47,128.52,1.12,100.5,95.0,False,0.236,False,True
+2026-12-01,AON,Aon plc,Financials,,339.82,339.63,338.09,307.84,-0.74,100.51,95.0,False,-0.793,False,False
+2026-12-01,KKR,KKR & Co.,Financials,,96.32,96.17,95.83,93.25,-0.11,100.51,95.0,False,0.0696,False,False
+2026-12-01,AES,AES Corporation,Utilities,,15.04,15.03,14.96,14.85,0.07,100.51,95.0,False,0.0007,False,True
+2026-12-01,CMS,CMS Energy,Utilities,,70.53,70.17,70.17,67.55,-0.42,100.51,95.0,False,-0.0323,False,False
+2026-12-01,EVRG,Evergy,Utilities,,87.37,86.4,86.9,83.31,0.4,100.54,95.0,False,-0.1712,True,True
+2026-12-01,TDG,TransDigm Group,Industrials,,1194.1,1178.83,1187.09,1147.19,0.81,100.59,95.0,False,-2.1731,True,True
+2026-12-01,AEE,Ameren,Utilities,,113.9,113.17,113.23,107.65,-0.08,100.59,95.0,False,-0.1993,False,True
+2026-12-01,DLTR,Dollar Tree,Consumer Staples,,142.59,141.61,141.7,129.14,-3.2,100.63,95.0,False,-0.0918,False,False
+2026-12-01,BIIB,Biogen,Health Care,,255.59,255.19,253.98,242.12,-2.03,100.63,95.0,False,-0.0926,False,False
+2026-12-01,ECL,Ecolab,Materials,,307.72,305.38,305.76,293.31,-0.65,100.64,95.0,False,-0.2154,False,False
+2026-12-01,ES,Eversource Energy,Utilities,,71.74,71.2,71.25,68.02,-0.77,100.68,95.0,False,-0.0447,False,False
+2026-12-01,WY,Weyerhaeuser,Real Estate,,20.71,20.41,20.57,19.92,-0.48,100.68,95.0,False,0.0416,False,True
+2026-12-01,BSX,Boston Scientific,Health Care,,44.32,44.16,44.02,43.89,-1.07,100.68,95.0,False,0.15,False,False
+2026-12-01,STZ,Constellation Brands,Consumer Staples,,143.6,138.25,142.61,131.26,3.04,100.69,95.0,False,-0.8896,True,True
+2026-12-01,XEL,Xcel Energy,Utilities,,81.12,80.43,80.55,76.84,0.42,100.71,95.0,False,-0.1619,True,True
+2026-12-01,CTSH,Cognizant,Information Technology,,62.7,62.08,62.25,62.17,-1.09,100.73,90.0,False,0.2164,False,False
+2026-12-01,LIN,Linde plc,Materials,,523.75,519.61,519.94,502.25,-1.24,100.73,95.0,False,-0.0238,False,False
+2026-12-01,OTIS,Otis Worldwide,Industrials,,78.37,78.09,77.79,72.61,-0.38,100.74,95.0,False,-0.1543,False,True
+2026-12-01,SO,Southern Company,Utilities,,94.08,93.56,93.38,89.67,-0.34,100.75,95.0,False,-0.102,False,True
+2026-12-01,GPC,Genuine Parts Company,Consumer Discretionary,,123.98,122.01,123.04,125.37,0.97,100.76,90.0,False,0.3893,False,True
+2026-12-01,TSN,Tyson Foods,Consumer Staples,,61.65,61.17,61.18,56.38,-1.01,100.77,95.0,False,-0.2292,False,False
+2026-12-01,HLT,Hilton Worldwide,Consumer Discretionary,,372.75,367.24,369.81,348.26,1.1,100.79,90.0,False,-1.3984,True,True
+2026-12-01,CVX,Chevron Corporation,Energy,,213.61,213.17,211.88,213.87,0.76,100.81,95.0,False,0.1066,False,False
+2026-12-01,LH,Labcorp,Health Care,,371.84,370.37,368.82,340.21,0.38,100.82,95.0,False,-1.6558,True,False
+2026-12-01,AWK,American Water Works,Utilities,,150.94,150.18,149.7,139.84,-1.04,100.83,95.0,False,-0.2433,False,False
+2026-12-01,SPG,Simon Property Group,Real Estate,,232.45,231.05,230.51,215.61,-0.34,100.84,95.0,False,-0.4954,False,True
+2026-12-01,VZ,Verizon,Communication Services,,46.8,46.33,46.41,45.36,-0.95,100.84,90.0,False,0.0862,False,True
+2026-12-01,YUM,Yum! Brands,Consumer Discretionary,,163.28,162.49,161.87,151.59,-0.81,100.87,90.0,False,-0.1355,False,False
+2026-12-01,STLD,Steel Dynamics,Materials,,227.78,220.07,225.79,233.62,3.79,100.88,95.0,False,0.238,False,True
+2026-12-01,SRE,Sempra,Utilities,,79.68,78.88,78.97,80.45,1.04,100.9,95.0,False,0.2186,False,True
+2026-12-01,BALL,Ball Corporation,Materials,,66.0,65.72,65.39,62.5,0.17,100.94,95.0,False,-0.0317,True,True
+2026-12-01,NEE,NextEra Energy,Utilities,,85.73,84.49,84.92,80.9,0.86,100.96,95.0,False,-0.1002,True,True
+2026-12-01,DUK,Duke Energy,Utilities,,130.44,129.72,129.18,122.41,-0.34,100.98,95.0,False,-0.1898,False,True
+2026-12-01,HPE,Hewlett Packard Enterprise,Information Technology,,46.67,45.0,46.21,55.89,4.52,100.99,90.0,False,0.3636,False,True
+2026-12-01,TRMB,Trimble Inc.,Information Technology,,55.53,54.64,54.98,58.37,1.2,101.0,90.0,False,0.2743,False,True
+2026-12-01,HST,Host Hotels & Resorts,Real Estate,,25.48,24.99,25.22,24.19,2.21,101.03,95.0,False,-0.0827,True,True
+2026-12-01,V,Visa Inc.,Financials,,424.97,424.33,420.58,400.21,-0.88,101.04,95.0,False,-0.2083,True,False
+2026-12-01,PNR,Pentair,Industrials,,70.54,70.49,69.8,61.07,-1.51,101.07,95.0,False,-0.1994,False,False
+2026-12-01,GEHC,GE HealthCare,Health Care,,83.76,82.92,82.87,74.44,0.67,101.07,95.0,False,-0.3822,True,True
+2026-12-01,ARE,Alexandria Real Estate Equities,Real Estate,,43.95,42.2,43.47,44.22,2.02,101.1,95.0,False,0.1875,False,False
+2026-12-01,SWKS,Skyworks Solutions,Information Technology,,84.35,84.2,83.43,83.57,-0.9,101.11,90.0,False,0.1022,False,False
+2026-12-01,APD,Air Products,Materials,,314.77,312.85,311.32,299.7,-1.08,101.11,95.0,False,0.1223,False,False
+2026-12-01,PEG,Public Service Enterprise Group,Utilities,,75.31,74.58,74.47,72.07,0.9,101.13,95.0,False,-0.0716,True,True
+2026-12-01,MRSH,Marsh McLennan,Financials,,211.06,210.79,208.68,192.46,-1.72,101.14,95.0,False,-0.1806,False,False
+2026-12-01,AMZN,Amazon,Consumer Discretionary,,262.48,251.11,259.47,255.36,1.45,101.16,90.0,False,-0.2888,True,False
+2026-12-01,SCHW,Charles Schwab Corporation,Financials,,93.5,93.09,92.41,93.5,-0.34,101.18,95.0,False,0.4277,False,False
+2026-12-01,CMCSA,Comcast,Communication Services,,25.35,25.22,25.04,23.07,-0.98,101.22,90.0,False,-0.022,False,False
+2026-12-01,D,Dominion Energy,Utilities,,68.67,67.81,67.84,64.78,0.78,101.22,95.0,False,-0.0577,True,True
+2026-12-01,VMC,Vulcan Materials Company,Materials,,287.32,287.12,283.82,265.72,-1.24,101.23,95.0,False,0.1548,False,False
+2026-12-01,LUV,Southwest Airlines,Industrials,,46.27,44.87,45.7,43.27,-0.52,101.25,95.0,False,-0.0551,False,True
+2026-12-01,BNY,BNY Mellon,Financials,,150.94,149.18,149.05,146.59,1.79,101.27,95.0,False,0.0692,False,True
+2026-12-01,GEN,Gen Digital,Information Technology,,30.45,29.56,30.06,26.39,1.5,101.29,90.0,False,-0.1422,True,True
+2026-12-01,BX,Blackstone Inc.,Financials,,120.8,120.41,119.25,115.67,-0.75,101.3,95.0,False,0.3495,False,False
+2026-12-01,ROP,Roper Technologies,Information Technology,,482.82,478.43,476.57,423.98,0.14,101.31,90.0,False,-2.2025,True,True
+2026-12-01,SHW,Sherwin-Williams,Materials,,355.83,354.68,351.2,337.06,-1.04,101.32,95.0,False,0.5263,False,False
+2026-12-01,EOG,EOG Resources,Energy,,152.65,152.58,150.66,150.49,0.75,101.32,95.0,False,-0.1694,True,False
+2026-12-01,MA,Mastercard,Financials,,661.42,660.44,652.78,617.27,-0.35,101.32,95.0,False,-0.4949,True,False
+2026-12-01,PPG,PPG Industries,Materials,,124.23,122.91,122.59,113.99,0.02,101.34,95.0,False,-0.2255,True,True
+2026-12-01,DOC,Healthpeak Properties,Real Estate,,20.31,20.17,20.04,19.47,-1.26,101.35,95.0,False,0.0743,False,False
+2026-12-01,CNP,CenterPoint Energy,Utilities,,40.89,40.22,40.34,39.57,1.54,101.37,95.0,False,-0.0018,True,True
+2026-12-01,LHX,L3Harris,Industrials,,267.92,265.94,264.25,253.42,0.19,101.39,95.0,False,-0.139,True,True
+2026-12-01,CBOE,Cboe Global Markets,Financials,,363.92,357.0,358.83,321.82,1.47,101.42,95.0,False,-2.7849,True,True
+2026-12-01,HII,Huntington Ingalls Industries,Industrials,,302.59,302.34,298.31,282.57,-0.59,101.44,95.0,False,-0.0412,True,False
+2026-12-01,TXN,Texas Instruments,Information Technology,,295.0,288.11,290.74,287.56,3.71,101.47,90.0,False,-1.0137,True,True
+2026-12-01,PG,Procter & Gamble,Consumer Staples,,172.02,170.94,169.49,159.45,-0.54,101.49,95.0,False,-0.3023,False,True
+2026-12-01,NSC,Norfolk Southern,Industrials,,331.01,326.64,326.15,323.71,1.25,101.49,95.0,False,0.4295,False,True
+2026-12-01,AMGN,Amgen,Health Care,,466.63,465.02,459.77,438.44,0.02,101.49,95.0,False,0.1076,False,False
+2026-12-01,UNP,Union Pacific Corporation,Industrials,,302.67,298.01,298.19,290.13,1.21,101.5,95.0,False,-0.1418,True,True
+2026-12-01,EIX,Edison International,Utilities,,62.52,61.94,61.56,57.8,-0.43,101.55,95.0,False,-0.0265,False,True
+2026-12-01,COST,Costco,Consumer Staples,,1077.06,1071.22,1060.38,983.94,-0.25,101.57,95.0,False,-2.6495,False,True
+2026-12-01,FTV,Fortive,Industrials,,67.63,66.53,66.55,61.7,1.49,101.62,95.0,False,-0.2647,True,True
+2026-12-01,ADP,Automatic Data Processing,Industrials,,312.42,310.98,307.43,289.79,-0.87,101.62,95.0,False,-0.0587,False,False
+2026-12-01,CBRE,CBRE Group,Real Estate,,136.49,134.91,134.3,132.17,-1.02,101.63,95.0,False,0.7261,False,False
+2026-12-01,CRH,CRH plc,Materials,,95.79,95.41,94.26,88.21,-0.72,101.63,95.0,False,0.1468,False,False
+2026-12-01,QCOM,Qualcomm,Information Technology,,170.67,167.22,167.88,175.43,-0.04,101.66,90.0,False,1.113,False,True
+2026-12-01,AMCR,Amcor,Materials,,44.9,44.88,44.16,43.49,-1.36,101.67,95.0,False,0.1856,False,False
+2026-12-01,CF,CF Industries,Materials,,120.45,118.21,118.46,117.62,1.5,101.68,95.0,False,0.1515,False,True
+2026-12-01,TT,Trane Technologies,Industrials,,416.64,411.19,409.7,437.19,0.91,101.69,95.0,False,2.239,False,True
+2026-12-01,DGX,Quest Diagnostics,Health Care,,263.85,260.18,259.46,245.83,0.33,101.69,95.0,False,-0.2862,False,True
+2026-12-01,MAS,Masco,Industrials,,86.12,85.68,84.67,76.93,-0.3,101.72,95.0,False,-0.207,False,True
+2026-12-01,FDX,FedEx,Industrials,,322.5,313.21,316.96,303.81,2.04,101.75,95.0,False,-0.586,True,True
+2026-12-01,LMT,Lockheed Martin,Industrials,,599.25,593.15,588.84,562.62,-1.28,101.77,95.0,False,0.1265,False,False
+2026-12-01,MKC,McCormick & Company,Consumer Staples,,48.68,47.88,47.82,47.01,1.12,101.8,95.0,False,0.2187,False,True
+2026-12-01,MAR,Marriott International,Consumer Discretionary,,427.64,420.57,420.05,392.71,1.59,101.81,90.0,False,-1.4842,True,True
+2026-12-01,WAT,Waters Corporation,Health Care,,469.71,469.63,461.07,450.0,-0.25,101.87,95.0,False,0.1001,False,False
+2026-12-01,XYL,Xylem Inc.,Industrials,,97.91,95.85,96.09,99.34,2.17,101.89,95.0,False,0.5415,False,True
+2026-12-01,A,Agilent Technologies,Health Care,,179.81,179.72,176.42,174.11,-0.79,101.92,95.0,False,0.3148,False,False
+2026-12-01,IDXX,Idexx Laboratories,Health Care,,709.84,702.86,696.38,603.46,0.08,101.93,95.0,False,-3.3715,False,True
+2026-12-01,HD,Home Depot (The),Consumer Discretionary,,355.28,348.0,348.44,321.26,-0.0,101.96,90.0,False,-0.0459,False,True
+2026-12-01,RTX,RTX Corporation,Industrials,,200.21,198.64,196.34,192.08,0.6,101.97,95.0,False,0.2866,False,True
+2026-12-01,MOS,Mosaic Company (The),Materials,,21.48,20.85,21.05,20.41,2.14,102.03,95.0,False,0.0511,False,True
+2026-12-01,ICE,Intercontinental Exchange,Financials,,178.76,177.8,175.15,164.36,0.34,102.06,95.0,False,-0.1396,True,True
+2026-12-01,DPZ,Domino's,Consumer Discretionary,,351.69,347.89,344.57,320.79,0.51,102.07,90.0,False,-0.1494,False,True
+2026-12-01,SBUX,Starbucks,Consumer Discretionary,,109.47,108.34,107.24,100.83,0.19,102.08,90.0,False,-0.0788,True,True
+2026-12-01,BEN,Franklin Resources,Financials,,35.02,34.7,34.3,32.85,0.95,102.09,95.0,False,-0.0308,True,True
+2026-12-01,INVH,Invitation Homes,Real Estate,,27.62,27.31,27.04,26.83,0.07,102.13,95.0,False,0.1201,False,True
+2026-12-01,GILD,Gilead Sciences,Health Care,,174.36,173.6,170.71,160.46,-0.4,102.14,95.0,False,0.0405,False,False
+2026-12-01,NOC,Northrop Grumman,Industrials,,554.95,554.3,543.17,524.1,-0.65,102.17,95.0,False,0.581,False,False
+2026-12-01,BBY,Best Buy,Consumer Discretionary,,103.59,101.55,101.31,95.67,0.82,102.25,90.0,False,-0.1053,True,True
+2026-12-01,COP,ConocoPhillips,Energy,,140.0,139.71,136.89,136.97,1.1,102.27,95.0,False,0.0974,False,False
+2026-12-01,IBM,IBM,Information Technology,,246.54,243.57,241.05,236.56,0.53,102.28,90.0,False,0.7714,False,False
+2026-12-01,CSX,CSX Corporation,Industrials,,52.04,51.12,50.87,49.42,1.52,102.29,95.0,False,-0.0003,True,True
+2026-12-01,DVN,Devon Energy,Energy,,44.49,44.48,43.48,46.85,1.27,102.31,95.0,False,0.2361,False,False
+2026-12-01,T,AT&T,Communication Services,,22.77,22.08,22.25,22.78,-1.43,102.33,90.0,False,0.1698,False,True
+2026-12-01,FOXA,Fox Corporation (Class A),Communication Services,,68.05,66.36,66.47,64.85,1.83,102.37,90.0,False,0.0636,False,True
+2026-12-01,TSCO,Tractor Supply,Consumer Discretionary,,38.61,38.04,37.69,34.6,-0.9,102.45,90.0,False,0.0195,False,True
+2026-12-01,PYPL,PayPal,Financials,,59.64,58.9,58.21,56.52,0.81,102.46,95.0,False,0.1025,False,True
+2026-12-01,CSGP,CoStar Group,Real Estate,,32.11,31.69,31.33,30.45,-3.69,102.48,95.0,False,0.2902,False,False
+2026-12-01,EXE,Expand Energy,Energy,,87.78,87.24,85.65,87.63,1.14,102.49,95.0,False,0.4483,False,True
+2026-12-01,CRL,Charles River Laboratories,Health Care,,344.8,341.93,336.39,323.49,-0.53,102.5,95.0,False,-0.2773,True,False
+2026-12-01,HAL,Halliburton,Energy,,32.96,32.71,32.15,32.86,1.6,102.51,95.0,False,0.1177,False,False
+2026-12-01,MU,Micron Technology,Information Technology,,731.58,686.64,713.62,876.06,5.96,102.52,90.0,False,7.1137,False,True
+2026-12-01,TPR,"Tapestry, Inc.",Consumer Discretionary,,132.86,130.48,129.59,121.01,2.0,102.53,90.0,False,-0.1114,True,True
+2026-12-01,CME,CME Group,Financials,,318.83,315.41,310.9,293.91,0.52,102.55,95.0,False,-0.3731,True,True
+2026-12-01,DOV,Dover Corporation,Industrials,,211.39,204.95,206.08,199.23,3.07,102.57,95.0,False,-0.0075,True,True
+2026-12-01,GD,General Dynamics,Industrials,,368.25,362.62,359.03,348.58,1.42,102.57,95.0,False,0.6588,False,True
+2026-12-01,CVNA,Carvana,Consumer Discretionary,,72.94,70.49,71.1,65.73,2.75,102.59,90.0,False,-0.1181,True,True
+2026-12-01,EQT,EQT Corporation,Energy,,52.48,52.45,51.13,52.08,0.94,102.65,95.0,False,0.2243,False,False
+2026-12-01,DXCM,Dexcom,Health Care,,84.82,82.82,82.57,83.53,2.8,102.72,95.0,False,0.4354,False,True
+2026-12-01,GEV,GE Vernova,Industrials,,802.72,778.16,781.49,873.67,3.41,102.72,95.0,False,6.4366,False,True
+2026-12-01,FOX,Fox Corporation (Class B),Communication Services,,61.02,58.53,59.37,57.93,2.42,102.77,90.0,False,0.0736,False,True
+2026-12-01,CCL,Carnival Corporation,Consumer Discretionary,,29.88,28.65,29.07,27.1,4.33,102.8,90.0,False,-0.1031,True,True
+2026-12-01,MGM,MGM Resorts,Consumer Discretionary,,34.34,33.99,33.4,31.58,-1.15,102.81,90.0,False,0.1826,False,True
+2026-12-01,CLX,Clorox,Consumer Staples,,108.91,108.57,105.89,92.61,-2.45,102.85,95.0,False,-0.1855,False,False
+2026-12-01,ZBRA,Zebra Technologies,Information Technology,,330.95,323.3,321.73,355.23,0.39,102.87,90.0,False,3.1351,False,True
+2026-12-01,ETN,Eaton Corporation,Industrials,,351.36,337.28,341.48,382.46,6.32,102.89,95.0,False,2.4527,False,True
+2026-12-01,OKE,Oneok,Energy,,89.92,88.62,87.39,89.25,2.3,102.9,95.0,False,0.2971,False,True
+2026-12-01,MLM,Martin Marietta Materials,Materials,,540.03,530.08,524.83,507.06,-0.59,102.9,95.0,False,2.1891,False,True
+2026-12-01,MMM,3M,Industrials,,190.81,186.22,185.4,174.51,0.41,102.92,95.0,False,0.3096,False,False
+2026-12-01,CRWD,CrowdStrike,Information Technology,,232.97,230.02,226.35,244.3,-0.96,102.93,90.0,False,0.9927,False,True
+2026-12-01,WAB,Wabtec,Industrials,,299.18,292.73,290.66,287.48,2.07,102.93,95.0,False,0.7147,False,True
+2026-12-01,F,Ford Motor Company,Consumer Discretionary,,12.32,12.01,11.97,12.03,0.08,102.93,90.0,False,0.0967,False,True
+2026-12-01,NTAP,NetApp,Information Technology,,179.74,167.3,174.59,199.04,6.23,102.95,90.0,False,1.3028,False,True
+2026-12-01,TMUS,T-Mobile US,Communication Services,,170.31,165.89,165.41,160.56,0.72,102.96,90.0,False,0.4779,False,True
+2026-12-01,BA,Boeing,Industrials,,173.57,169.1,168.52,179.77,1.49,103.0,95.0,False,1.6112,False,True
+2026-12-01,FERG,Ferguson Enterprises,Industrials,,258.72,255.96,251.17,235.49,1.09,103.0,95.0,False,0.0405,False,True
+2026-12-01,SYY,Sysco,Consumer Staples,,80.69,80.45,78.33,79.21,-0.85,103.01,95.0,False,0.4955,False,False
+2026-12-01,ABNB,Airbnb,Consumer Discretionary,,184.54,178.02,179.07,170.77,3.61,103.05,90.0,False,-0.2087,True,True
+2026-12-01,ARES,Ares Management,Financials,,137.04,136.3,132.97,124.81,-0.61,103.06,95.0,False,0.3904,False,False
+2026-12-01,REGN,Regeneron Pharmaceuticals,Health Care,,977.83,969.6,947.57,851.74,0.85,103.19,95.0,False,-1.2925,False,True
+2026-12-01,JCI,Johnson Controls,Industrials,,143.21,140.33,138.78,146.15,2.46,103.19,95.0,False,0.7221,False,True
+2026-12-01,ROK,Rockwell Automation,Industrials,,407.74,399.11,394.87,418.12,3.05,103.26,95.0,False,2.5608,False,True
+2026-12-01,Q,Qnity Electronics,Information Technology,,119.78,115.66,115.99,119.74,4.51,103.27,90.0,False,0.3041,False,True
+2026-12-01,CMI,Cummins,Industrials,,456.17,438.72,441.73,489.16,4.87,103.27,95.0,False,4.2007,False,True
+2026-12-01,IEX,IDEX Corporation,Industrials,,239.19,230.69,231.61,232.35,3.25,103.27,95.0,False,0.3147,False,True
+2026-12-01,GE,GE Aerospace,Industrials,,337.01,328.83,326.2,315.25,1.6,103.31,95.0,False,0.4985,False,True
+2026-12-01,CAT,Caterpillar Inc.,Industrials,,590.01,581.77,571.07,684.94,3.1,103.32,95.0,False,9.1374,False,True
+2026-12-01,RCL,Royal Caribbean Group,Consumer Discretionary,,331.2,317.06,320.3,294.16,3.2,103.4,90.0,False,-0.7215,True,True
+2026-12-01,GRMN,Garmin,Consumer Discretionary,,292.72,285.98,283.03,283.31,1.99,103.42,90.0,False,1.1721,False,True
+2026-12-01,WTW,Willis Towers Watson,Financials,,349.3,348.38,337.64,318.25,-1.93,103.45,95.0,False,1.499,False,False
+2026-12-01,PH,Parker Hannifin,Industrials,,958.78,935.0,926.73,938.59,3.0,103.46,95.0,False,2.9411,False,True
+2026-12-01,VST,Vistra Corp.,Utilities,,131.01,127.8,126.62,138.69,3.26,103.47,95.0,False,0.8705,False,True
+2026-12-01,FDXF,FedEx Freight,Industrials,,130.99,124.97,126.59,118.42,4.2,103.48,95.0,False,-0.4108,True,True
+2026-12-01,NDAQ,"Nasdaq, Inc.",Financials,,111.29,109.8,107.54,100.84,1.75,103.49,95.0,False,-0.0364,True,True
+2026-12-01,BKR,Baker Hughes,Energy,,49.52,48.14,47.84,52.59,3.4,103.51,95.0,False,0.4398,False,True
+2026-12-01,APO,Apollo Global Management,Financials,,123.53,122.5,119.33,117.06,-0.04,103.52,95.0,False,0.6233,False,True
+2026-12-01,LITE,Lumentum,Information Technology,,580.35,555.27,560.64,781.68,5.38,103.52,90.0,False,12.3605,False,True
+2026-12-01,AME,Ametek,Industrials,,242.89,237.01,234.62,242.48,2.88,103.52,95.0,False,0.8601,False,True
+2026-12-01,URI,United Rentals,Industrials,,1121.49,1085.02,1083.22,1076.1,3.86,103.53,95.0,False,-0.4625,True,True
+2026-12-01,TEL,TE Connectivity,Information Technology,,221.15,215.92,213.4,214.14,2.98,103.63,90.0,False,0.7335,False,True
+2026-12-01,MSI,Motorola Solutions,Information Technology,,546.17,542.03,526.87,487.94,-0.11,103.66,90.0,False,0.1873,False,True
+2026-12-01,RDDT,Reddit,Communication Services,,98.8,94.47,95.28,125.45,3.35,103.7,90.0,False,2.3687,False,True
+2026-12-01,CDW,CDW Corporation,Information Technology,,172.85,168.72,166.65,154.64,1.63,103.72,90.0,False,0.1084,False,True
+2026-12-01,APA,APA Corporation,Energy,,47.6,47.47,45.86,46.33,1.77,103.8,95.0,False,0.093,False,False
+2026-12-01,DD,DuPont,Industrials,,157.45,154.83,151.59,140.02,1.86,103.87,95.0,False,0.0404,False,True
+2026-12-01,LOW,Lowe's,Consumer Discretionary,,236.7,234.75,227.81,206.35,0.01,103.9,90.0,False,0.2531,False,True
+2026-12-01,NDSN,Nordson Corporation,Industrials,,334.99,322.5,322.41,325.07,3.08,103.9,95.0,False,1.1892,False,True
+2026-12-01,MRNA,Moderna,Health Care,,238.53,237.87,229.51,216.89,-2.16,103.93,95.0,False,0.8769,False,False
+2026-12-01,FANG,Diamondback Energy,Energy,,186.77,183.52,179.63,187.93,2.13,103.98,95.0,False,1.2627,False,True
+2026-12-01,OMC,Omnicom Group,Communication Services,,91.58,89.63,88.06,81.94,1.19,103.99,90.0,False,0.179,False,True
+2026-12-01,TGT,Target Corporation,Consumer Staples,,171.28,168.37,164.54,157.81,0.17,104.1,95.0,False,0.6918,False,True
+2026-12-01,MRVL,Marvell Technology,Information Technology,,153.67,146.78,147.61,208.93,6.03,104.1,90.0,False,3.6142,False,True
+2026-12-01,HWM,Howmet Aerospace,Industrials,,225.18,221.93,216.29,216.57,1.76,104.11,95.0,False,1.169,False,True
+2026-12-01,IR,Ingersoll Rand,Industrials,,87.33,85.21,83.78,79.8,1.95,104.23,95.0,False,0.1862,False,True
+2026-12-01,RL,Ralph Lauren Corporation,Consumer Discretionary,,408.0,400.45,391.13,379.96,1.56,104.31,90.0,False,1.5169,False,True
+2026-12-01,HUBB,Hubbell Incorporated,Industrials,,449.47,435.99,430.59,447.72,2.57,104.38,95.0,False,3.2736,False,True
+2026-12-01,UPS,United Parcel Service,Industrials,,115.3,113.59,110.31,101.87,1.52,104.52,95.0,False,0.074,False,True
+2026-12-01,KMI,Kinder Morgan,Energy,,32.82,32.23,31.4,31.9,2.63,104.53,95.0,False,0.16,False,True
+2026-12-01,CSCO,Cisco,Information Technology,,101.68,98.75,97.27,104.64,3.62,104.54,90.0,False,0.8744,False,True
+2026-12-01,DRI,Darden Restaurants,Consumer Discretionary,,243.26,241.19,232.63,217.63,-0.41,104.57,90.0,False,0.7378,False,True
+2026-12-01,IVZ,Invesco,Financials,,29.63,29.53,28.32,28.85,1.23,104.62,95.0,False,0.204,False,False
+2026-12-01,EMR,Emerson Electric,Industrials,,170.2,163.17,162.63,161.36,4.6,104.66,95.0,False,0.412,False,True
+2026-12-01,WMB,Williams Companies,Energy,,70.44,68.43,67.29,69.82,4.11,104.68,95.0,False,0.3735,False,True
+2026-12-01,MCHP,Microchip Technology,Information Technology,,64.42,61.74,61.53,70.32,4.0,104.7,90.0,False,0.8186,False,True
+2026-12-01,HON,Honeywell Technologies,Industrials,,233.86,226.48,223.3,217.0,2.49,104.73,95.0,False,0.8598,False,True
+2026-12-01,HPQ,HP Inc.,Information Technology,,30.54,30.28,29.15,30.53,-0.39,104.77,90.0,False,0.3683,False,False
+2026-12-01,META,Meta Platforms,Communication Services,,647.97,631.79,618.48,668.84,2.29,104.77,90.0,False,6.1081,False,True
+2026-12-01,PCAR,Paccar,Industrials,,110.66,107.06,105.63,107.1,2.89,104.77,95.0,False,0.8617,False,True
+2026-12-01,AVGO,Broadcom,Information Technology,,341.86,330.0,326.25,338.77,5.41,104.78,90.0,False,0.5121,False,True
+2026-12-01,VRSN,Verisign,Information Technology,,327.87,319.95,312.88,303.7,1.43,104.79,90.0,False,1.3991,False,True
+2026-12-01,FFIV,"F5, Inc.",Information Technology,,333.29,325.11,317.91,392.0,1.41,104.84,90.0,False,6.5246,False,True
+2026-12-01,TDY,Teledyne Technologies,Information Technology,,664.62,648.49,633.71,628.27,2.45,104.88,90.0,False,2.6735,False,True
+2026-12-01,EXPD,Expeditors International,Industrials,,203.45,197.95,193.93,193.24,2.58,104.91,95.0,False,1.0191,False,True
+2026-12-01,JBL,Jabil,Information Technology,,258.54,248.47,246.4,275.23,5.12,104.93,90.0,False,2.3314,False,True
+2026-12-01,LYV,Live Nation Entertainment,Communication Services,,189.09,183.75,180.17,175.15,2.88,104.95,90.0,False,0.6764,False,True
+2026-12-01,EME,Emcor,Industrials,,676.87,656.02,644.07,698.69,3.95,105.09,95.0,False,6.1641,False,True
+2026-12-01,DDOG,Datadog,Information Technology,,184.87,170.65,175.85,230.52,8.2,105.13,90.0,False,3.2835,False,True
+2026-12-01,GOOG,Alphabet Inc. (Class C),Communication Services,,296.6,291.25,282.08,311.72,1.65,105.15,90.0,False,3.3291,False,True
+2026-12-01,TRGP,Targa Resources,Energy,,300.56,294.11,285.73,287.66,3.7,105.19,95.0,False,0.8443,False,True
+2026-12-01,KLAC,KLA Corporation,Information Technology,,152.66,145.64,145.11,164.9,4.58,105.2,90.0,False,1.6653,False,True
+2026-12-01,KEYS,Keysight Technologies,Information Technology,,300.29,289.99,285.34,324.63,4.52,105.24,90.0,False,2.9875,False,True
+2026-12-01,TER,Teradyne,Information Technology,,248.67,235.6,236.01,313.0,5.1,105.36,90.0,False,5.3357,False,True
+2026-12-01,GOOGL,Alphabet Inc. (Class A),Communication Services,,299.98,294.55,284.42,314.61,1.63,105.47,90.0,False,3.474,False,True
+2026-12-01,VRT,Vertiv,Industrials,,202.65,193.01,191.99,215.9,7.94,105.55,95.0,False,1.8131,False,True
+2026-12-01,TKO,TKO Group Holdings,Communication Services,,202.73,196.76,191.83,183.61,2.58,105.68,90.0,False,0.8696,False,True
+2026-12-01,PCG,PG&E Corporation,Utilities,,14.43,14.16,13.65,13.13,0.77,105.73,95.0,False,0.0993,False,True
+2026-12-01,ODFL,Old Dominion,Industrials,,183.01,173.99,173.09,177.5,4.05,105.73,95.0,False,1.3483,False,True
+2026-12-01,NUE,Nucor,Materials,,268.83,258.96,254.14,254.14,3.85,105.78,95.0,False,1.3368,False,True
+2026-12-01,NXPI,NXP Semiconductors,Information Technology,,270.27,259.45,255.3,245.4,4.86,105.86,90.0,False,0.2077,False,True
+2026-12-01,DELL,Dell Technologies,Information Technology,,353.01,333.5,333.44,441.85,7.49,105.87,90.0,False,7.6582,False,True
+2026-12-01,JBHT,J.B. Hunt,Industrials,,239.96,232.35,226.63,227.14,3.28,105.88,95.0,False,1.6691,False,True
+2026-12-01,AXON,Axon Enterprise,Industrials,,351.44,351.04,331.76,384.43,-4.1,105.93,95.0,False,9.6185,False,False
+2026-12-01,CMG,Chipotle Mexican Grill,Consumer Discretionary,,38.34,37.12,36.06,32.86,3.01,106.32,90.0,False,0.1133,False,True
+2026-12-01,HONA,Honeywell Aerospace,Industrials,,170.65,163.62,160.2,159.8,3.59,106.53,95.0,False,1.0555,False,True
+2026-12-01,CHRW,C.H. Robinson,Industrials,,145.48,141.0,136.11,139.25,1.25,106.88,95.0,False,1.7056,False,True
+2026-12-01,ON,ON Semiconductor,Information Technology,,72.42,69.16,67.72,72.92,6.05,106.94,90.0,False,0.5643,False,True
+2026-12-01,EL,Estée Lauder Companies (The),Consumer Staples,,116.46,114.5,108.68,103.71,1.32,107.16,95.0,False,0.6953,False,True
+2026-12-01,NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,,19.05,17.58,17.73,16.32,8.73,107.42,90.0,False,-0.0205,True,True
+2026-12-01,GLW,Corning Inc.,Information Technology,,118.17,110.45,109.99,130.4,8.81,107.43,90.0,False,1.8074,False,True
+2026-12-01,ANET,Arista Networks,Information Technology,,195.71,184.66,181.91,189.63,7.46,107.59,90.0,False,0.7026,False,True
+2026-12-01,P,Everpure,Information Technology,,111.49,106.11,102.99,121.37,5.03,108.25,90.0,False,1.4267,False,True
+2026-12-01,OKTA,"Okta, Inc.",Information Technology,,206.28,202.86,190.35,202.21,-4.59,108.37,90.0,False,3.1008,False,False
+2026-12-01,DIS,Walt Disney Company (The),Communication Services,,130.98,128.03,120.68,113.01,1.86,108.53,90.0,False,0.8583,False,True
+2026-12-01,APH,Amphenol,Information Technology,,83.81,80.2,77.14,80.28,5.71,108.64,90.0,False,0.7178,False,True
+2026-12-01,NRG,NRG Energy,Utilities,,101.53,96.64,93.43,96.8,5.65,108.67,95.0,False,0.9478,False,True
+2026-12-01,INTC,Intel,Information Technology,,62.54,59.64,57.43,84.49,5.64,108.9,90.0,False,2.1091,False,True
+2026-12-01,FLEX,Flex Ltd.,Information Technology,,80.89,76.42,74.25,90.92,7.47,108.95,90.0,False,1.5208,False,True
+2026-12-01,MPWR,Monolithic Power Systems,Information Technology,,1425.77,1332.44,1303.95,1303.55,8.35,109.34,90.0,False,5.6264,False,True
+2026-12-01,CHTR,Charter Communications,Communication Services,,146.86,146.48,134.06,119.3,-2.24,109.55,90.0,False,1.4987,False,False
+2026-12-01,FIX,Comfort Systems USA,Industrials,,1222.06,1165.2,1114.29,1359.04,5.99,109.67,95.0,False,26.9392,False,True
+2026-12-01,PLTR,Palantir Technologies,Information Technology,,180.55,170.65,164.42,182.22,7.22,109.81,90.0,False,2.6522,False,True
+2026-12-01,TTWO,Take-Two Interactive,Communication Services,,240.78,235.52,218.43,209.33,1.33,110.23,90.0,False,2.6415,False,True
+2026-12-01,PWR,Quanta Services,Industrials,,652.43,608.26,590.25,620.14,9.42,110.53,95.0,False,5.9177,False,True
+2026-12-01,TSLA,"Tesla, Inc.",Consumer Discretionary,,424.46,413.13,383.71,379.82,2.59,110.62,90.0,False,4.1078,False,True
+2026-12-01,AKAM,Akamai Technologies,Information Technology,,96.5,92.67,87.09,95.44,2.55,110.81,90.0,False,1.6095,False,True
+2026-12-01,CIEN,Ciena,Information Technology,,296.11,275.19,266.02,325.73,7.13,111.31,90.0,False,5.7701,False,True
+2026-12-01,FTNT,Fortinet,Information Technology,,145.5,142.49,129.67,157.39,0.75,112.21,90.0,False,3.8151,False,True
+2026-12-01,APP,AppLovin,Communication Services,,427.82,408.9,379.0,317.62,4.63,112.88,90.0,False,1.1902,False,True
+2026-12-01,WDC,Western Digital,Information Technology,,337.22,317.44,295.33,357.73,4.85,114.18,90.0,False,8.3425,False,True
+2026-12-01,STX,Seagate Technology,Information Technology,,593.65,557.32,518.17,668.73,5.33,114.57,90.0,False,16.8544,False,True
+2026-12-01,PANW,Palo Alto Networks,Information Technology,,397.57,386.45,343.23,367.34,-1.58,115.83,90.0,False,8.8645,False,True
+2026-12-01,GNRC,Generac,Industrials,,230.54,220.0,197.43,201.89,5.04,116.77,95.0,False,4.2017,False,True
+2026-12-01,COHR,Coherent Corp.,Information Technology,,265.86,245.92,212.98,247.7,9.57,124.83,90.0,False,7.5467,False,True
+2026-12-01,BE,Bloom Energy,Industrials,,227.22,208.68,181.51,223.11,18.09,125.18,95.0,False,5.9889,False,True
